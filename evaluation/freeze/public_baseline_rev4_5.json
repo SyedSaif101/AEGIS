@@ -1,0 +1,579 @@
+{
+ "baseline": "public per-file baseline of the frozen research specification, revision 4.5",
+ "derived_from": {
+  "freeze_record_sha256": "3a20a7f2fccaeb1c9fa72536b41c523a4a90d1696e57dcbaae28272014f7f5a7",
+  "generator_sha256": "cf92f94730cfb79072e35a2d8019f5812dafef009a21c9533a710adc868d0940",
+  "manifest": "evaluation/freeze/freeze_manifest_rev4_5.json",
+  "manifest_sha256": "87018c555302be46781a67422152dbaf3c72974f2ae8695d9036fb25f23c4871"
+ },
+ "method": "for each protected tree: the files of the frozen snapshot with their SHA-256; hashing the sorted lines '<path>\\0<sha256>\\n' reproduces the manifest's tree_sha256 (generator method build_freeze_manifest.tree_hash)",
+ "trees": {
+  "aegis": {
+   "entries": [
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/agents/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 2278,
+     "distribution": "public",
+     "path": "aegis/agents/aggregator.py",
+     "sha256": "0270ce3ce702fbfec3899648ce0e2b3a15e02c767dde291dbfa4190d30504dd4"
+    },
+    {
+     "bytes": 7684,
+     "distribution": "public",
+     "path": "aegis/agents/base.py",
+     "sha256": "fa27cb2fb27ac2e47ea7cfbed46e07125c2d6d30b3f8ff4c1ae80c80cd7f2fae"
+    },
+    {
+     "bytes": 2151,
+     "distribution": "public",
+     "path": "aegis/agents/detection.py",
+     "sha256": "ba4bcbb96ca11b0135388375d19ba16db3eb5628b216d9a8bb21616d759c4619"
+    },
+    {
+     "bytes": 1684,
+     "distribution": "public",
+     "path": "aegis/agents/forensics.py",
+     "sha256": "7d43996816d49e0cd218f51dc4e95cb42ac1167dda4c88d20eb9af3a68e0b356"
+    },
+    {
+     "bytes": 5828,
+     "distribution": "public",
+     "path": "aegis/agents/reporter.py",
+     "sha256": "2ab578f41b60397774a8b8d4101776ca35603ea110677d67a20d595aac751d9a"
+    },
+    {
+     "bytes": 7906,
+     "distribution": "public",
+     "path": "aegis/agents/reviewer.py",
+     "sha256": "4179ca8a396619a1dbe2eef83e6bbf89d1b62c32284f0313c74320e7c930bac3"
+    },
+    {
+     "bytes": 2464,
+     "distribution": "public",
+     "path": "aegis/agents/supervisor.py",
+     "sha256": "c6cfb1aff629c943fd708de6ae4b9e6b30b51f4f65aacda1bbbb7b00026db771"
+    },
+    {
+     "bytes": 1485,
+     "distribution": "public",
+     "path": "aegis/agents/threat_intel.py",
+     "sha256": "eb884fe9a81b6848141f11342dc697b42a1d5d65b3ca61706c18213c30b9d23b"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/api/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 2407,
+     "distribution": "public",
+     "path": "aegis/config.py",
+     "sha256": "581b118487e0a21424cc2fcb7abf4058d19a88ac6e85a6d7eafa97913a7c180e"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/database/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 3796,
+     "distribution": "public",
+     "path": "aegis/database/database.py",
+     "sha256": "c813ac3fd78ad86ee26d31626ccb41c5da4636dce69429f029bce6e411116f7c"
+    },
+    {
+     "bytes": 6677,
+     "distribution": "public",
+     "path": "aegis/database/repository.py",
+     "sha256": "7ebc5ae6ba3646a98d89d7217f6bd1409bf3b88a2db4c15bbf10cb67df4f50ae"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/evaluation/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 66792,
+     "distribution": "public",
+     "path": "aegis/evaluation/llm_benchmark.py",
+     "sha256": "53fa209de6b627a4364ae8a6d437266c627e1bfbaf2631cba5990aa5c37e1528"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/graph/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 5454,
+     "distribution": "public",
+     "path": "aegis/graph/state.py",
+     "sha256": "137fce43eb5b5be2f91b40a9fae986bcfcdc90b91cf90fa05706e0b2c96ee406"
+    },
+    {
+     "bytes": 7197,
+     "distribution": "public",
+     "path": "aegis/graph/workflow.py",
+     "sha256": "58622c5f95813790f991b5b62e814764725b0b26f539c5b7dc0fba64242b628c"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/rag/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 2735,
+     "distribution": "public",
+     "path": "aegis/rag/chunking.py",
+     "sha256": "22990f3f6891adc540fc43d423e3e837668f66851ea3ae6ca460b0ab8cf498ef"
+    },
+    {
+     "bytes": 2566,
+     "distribution": "public",
+     "path": "aegis/rag/citations.py",
+     "sha256": "ff56c54429e8d6cade1fe5a1defcdd54a5f9a475c1bd76828552b203544f86e3"
+    },
+    {
+     "bytes": 4438,
+     "distribution": "public",
+     "path": "aegis/rag/embeddings.py",
+     "sha256": "e041476aa61df56fa22a673258deda514c960a6fa21c5bd2afa4be2594fbb90b"
+    },
+    {
+     "bytes": 2579,
+     "distribution": "public",
+     "path": "aegis/rag/evaluation.py",
+     "sha256": "c9f68bc794f25c1df922930754f190ea6b7283c4878083cdb0a49c851df5924e"
+    },
+    {
+     "bytes": 4071,
+     "distribution": "public",
+     "path": "aegis/rag/hybrid_search.py",
+     "sha256": "eff675a437b0f9d8ded6e95c03e4d608aa3b3a83086f958cf2e43d93c6ba1156"
+    },
+    {
+     "bytes": 2065,
+     "distribution": "public",
+     "path": "aegis/rag/ingestion.py",
+     "sha256": "1cdbb2c603072eaf111d50f51e139706d9807fede02766d8491d32205e0a45a6"
+    },
+    {
+     "bytes": 10151,
+     "distribution": "public",
+     "path": "aegis/rag/keyword_search.py",
+     "sha256": "ea99275dd498d938f68615b66a0b63cb7ff0d14dc5effd9fb9e9003f54bae966"
+    },
+    {
+     "bytes": 2309,
+     "distribution": "public",
+     "path": "aegis/rag/models.py",
+     "sha256": "9ca6a7a3073b9b70d145b29307ea33a6d0e4b2304bdf48d681e3435b5f163124"
+    },
+    {
+     "bytes": 7725,
+     "distribution": "public",
+     "path": "aegis/rag/parsers.py",
+     "sha256": "34dcca1c228ae5fe0c596100d03bba0e9b8abf75a595bcce328c61a5cd71250b"
+    },
+    {
+     "bytes": 1033,
+     "distribution": "public",
+     "path": "aegis/rag/reranking.py",
+     "sha256": "204c65ce9d54f2492ba3ca24090ed3c97a436a55518edac7eec6da9cd098f117"
+    },
+    {
+     "bytes": 3119,
+     "distribution": "public",
+     "path": "aegis/rag/vector_store.py",
+     "sha256": "12ed1ad5fff29ea6942e09f035dcf2037a019f1df3bd9e80bc86f9e2caea5921"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "aegis/security/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 7144,
+     "distribution": "public",
+     "path": "aegis/security/event_correlator.py",
+     "sha256": "4e57cc1db52240d0f42b28bf13ddaec0caf8bcbf122b63234327acb6c65e350c"
+    },
+    {
+     "bytes": 3270,
+     "distribution": "public",
+     "path": "aegis/security/log_parser.py",
+     "sha256": "499049034fc72bd967a6a18c68f3386c40b9afc378f607ba4ba3554a59233bee"
+    },
+    {
+     "bytes": 5203,
+     "distribution": "public",
+     "path": "aegis/security/normalization.py",
+     "sha256": "050627d702f4ea3c5ce28c529400582c6c153baad99e41deb1d4f72bbb92bf32"
+    },
+    {
+     "bytes": 7801,
+     "distribution": "public",
+     "path": "aegis/security/process_analysis.py",
+     "sha256": "150c1f8c0e1a1a6797c42f47f9c090d653165d1e746d6ce0068cb3ec8d875978"
+    },
+    {
+     "bytes": 1084,
+     "distribution": "public",
+     "path": "aegis/security/schemas.py",
+     "sha256": "1fe9e2714c794b319491225dd795d9a2ba6857e407be30fd5016947c0c4d3f5c"
+    },
+    {
+     "bytes": 6992,
+     "distribution": "public",
+     "path": "aegis/security/synthetic.py",
+     "sha256": "ca83550909c9be2c44382dbe37e162c3c1a4ba06d01eb600028b1fb949c359f7"
+    },
+    {
+     "bytes": 2457,
+     "distribution": "public",
+     "path": "aegis/security/timeline.py",
+     "sha256": "4feccdaa83a1e2ec2184ed548ed94c4f76538ea2176aa17eb7fdec8f9a1b1ed4"
+    }
+   ],
+   "files": 40,
+   "strict": false,
+   "tree_sha256": "b8c69e3625547c079e511fed2cd69a2b101a78536ec598a33a038e500b217b0d"
+  },
+  "datasets/manifests": {
+   "entries": [
+    {
+     "bytes": 1104,
+     "distribution": "public",
+     "path": "datasets/manifests/synthetic_ground_truth.json",
+     "sha256": "962fe4865c479213707f0c99c1b7aed5326bad38802b716fa5866484810816cb"
+    },
+    {
+     "bytes": 200,
+     "distribution": "public",
+     "path": "datasets/manifests/synthetic_source.json",
+     "sha256": "f1f65dbe8edc8b85822217de4cd1749f5aea734a5b95f28f4f7de1bf2727bd8d"
+    }
+   ],
+   "files": 2,
+   "strict": true,
+   "tree_sha256": "527f80a43dfeea0b872c1a76782c8c053ebbf2186c9f817dba52799316fe8231"
+  },
+  "evaluation/results": {
+   "entries": [
+    {
+     "bytes": 307,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_20261127T164419Z.csv",
+     "sha256": "e7c78c592e8d71d4e75a7b425127562b3fcf831e0abce21a7b3499a0d20134c9"
+    },
+    {
+     "bytes": 11493,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_20261127T164419Z.json",
+     "sha256": "f0506372287a21c22b07ca0923f1bfa2ffc0e64e2eac08a0b2a0848840a177d5"
+    },
+    {
+     "bytes": 3246466,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_20261127T164419Z_pull.log",
+     "sha256": "a6c2e221bff913d93673675e677812f0ff1e18da6aa70107e89a4e471da02114"
+    },
+    {
+     "bytes": 79,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_20261127T164419Z_stdout.log",
+     "sha256": "04b7fffc3ad6aa14d9cb7fb4a50848b85f5f4bb05a0ed5038558ab92bceab061"
+    },
+    {
+     "bytes": 158057,
+     "distribution": "withheld_local_only",
+     "path": "evaluation/results/llm_benchmark_v2_20261127T171958Z.json",
+     "sha256": "1a40a3a7c792d6038889d01b0afb6436a00e6c5dc95f134abb63c33d1f3a71d0"
+    },
+    {
+     "bytes": 666,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v2_20261127T171958Z_summary.csv",
+     "sha256": "8e0a2069595c67d5ee2741f735b58f2e4dfc54d373be378177620c4440ae6c57"
+    },
+    {
+     "bytes": 1601,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v2_20261127T171958Z_trials.csv",
+     "sha256": "247be26e1ab87bee1eba8b7739bbbb8f1c244498a2151814027ba5657ffa56b2"
+    },
+    {
+     "bytes": 296,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v2_stdout.log",
+     "sha256": "5f58ae7eddd14d31af9f48eae5cb57b5cbe395265da755830947dc6b6eb20165"
+    },
+    {
+     "bytes": 44923,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174214Z.json",
+     "sha256": "409fe8f913ceb073766f9d6f13c3cce8370ab175ad40b437cc67c8850aa55a16"
+    },
+    {
+     "bytes": 45086,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174214Z_rescored.json",
+     "sha256": "b564455e5d6081c09f10175ac49d9f5a34fba45ea3fe817a0465fb939d80b483"
+    },
+    {
+     "bytes": 782,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174214Z_summary.csv",
+     "sha256": "7b11a0869ff6bd4d42ff854c13c83365bdb244739bca732a47290efbc8de2357"
+    },
+    {
+     "bytes": 1458,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174214Z_trials.csv",
+     "sha256": "a6a49b4c28ddd9a1604acb7d67f8c5805373459172c1202f1eb265070925e44f"
+    },
+    {
+     "bytes": 367117,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174826Z.json",
+     "sha256": "dbbd049a69972b7ef3c4cfb87b061aa6bfb729ca6d8a283ce17e359c83ebcd3f"
+    },
+    {
+     "bytes": 1953,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174826Z_summary.csv",
+     "sha256": "2d19a1b3227f8fd13bf0de60eb0a22ef8e7cdd7d22f977a445c85ee6de416252"
+    },
+    {
+     "bytes": 10644,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_20261127T174826Z_trials.csv",
+     "sha256": "77a8f3b6ba62ae6a8ab0679529213b293e59c96a06139f0a2c314a68d8d91a72"
+    },
+    {
+     "bytes": 1001,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_nothink63_stdout.log",
+     "sha256": "df7fd6bdbc6b9e902fd03bfed21f4d4936efc14414ec9bec12b3203f6615f52b"
+    },
+    {
+     "bytes": 561,
+     "distribution": "public",
+     "path": "evaluation/results/llm_benchmark_v3_pilot_stdout.log",
+     "sha256": "3eff40d47aa82739ff7e7e136fa19debafa792171f407179a618b90343dcf144"
+    },
+    {
+     "bytes": 10009,
+     "distribution": "withheld_local_only",
+     "path": "evaluation/results/qwen3_think_probe2_20261127.json",
+     "sha256": "cd903ea095bc3320d3c41d2e9dfd3161dc1102739f30b777cc832b87d2012bef"
+    },
+    {
+     "bytes": 28700,
+     "distribution": "withheld_local_only",
+     "path": "evaluation/results/qwen3_think_probe_20261127.json",
+     "sha256": "37d2f9727dedc636a19f25d8e4e31bc317c5eaa9c473237e16ee290bd2fd132c"
+    },
+    {
+     "bytes": 343,
+     "distribution": "public",
+     "path": "evaluation/results/retrieval_hashing768.csv",
+     "sha256": "4631e050b1f05892b76b439062377601a6a767152b32ee95540b3551fd2f79e1"
+    },
+    {
+     "bytes": 10049,
+     "distribution": "public",
+     "path": "evaluation/results/retrieval_hashing768.json",
+     "sha256": "9fbad54ae31a81ad61c099ea12cfcdce54b3f1ab73b7ce12e49c3e066ac25d9e"
+    },
+    {
+     "bytes": 343,
+     "distribution": "public",
+     "path": "evaluation/results/retrieval_hashing768_attack.csv",
+     "sha256": "f0b392e40a6f55f0d5f505c6677402f5f566913291fe8d458357eaa644e14ff2"
+    },
+    {
+     "bytes": 343,
+     "distribution": "public",
+     "path": "evaluation/results/retrieval_hashing768_sigma.csv",
+     "sha256": "4631e050b1f05892b76b439062377601a6a767152b32ee95540b3551fd2f79e1"
+    }
+   ],
+   "files": 23,
+   "strict": true,
+   "tree_sha256": "8c5ab4160562518d88167f7c35b27c30c6956df0c4f44159a23dc616b88dbfed"
+  },
+  "reports": {
+   "entries": [
+    {
+     "bytes": 2731,
+     "distribution": "public",
+     "path": "reports/inv-benign_auth.json",
+     "sha256": "3bd67aeb84b18b72a342e0e0cf9b055aa988bfd9190265af7f2c77eb2d5f9989"
+    },
+    {
+     "bytes": 6672,
+     "distribution": "public",
+     "path": "reports/inv-benign_encoded_ps_approved-20261127T145738Z.json",
+     "sha256": "8ff010bb0cb939903febeca04b680e47167853a1726e4978874a6225fc339f5f"
+    },
+    {
+     "bytes": 9887,
+     "distribution": "public",
+     "path": "reports/inv-encoded_powershell_download-20261127T145735Z.json",
+     "sha256": "b34cd00bb373a73ef2d377138de42b88a373f65998dde18c001d63f9d2e4b933"
+    },
+    {
+     "bytes": 9759,
+     "distribution": "public",
+     "path": "reports/inv-encoded_powershell_download.json",
+     "sha256": "218715b4397501202ac31568239d856b2261df154128f03cf0b1fea5f98be914"
+    }
+   ],
+   "files": 4,
+   "strict": true,
+   "tree_sha256": "67fe56f01dfc64aa648902dfa67634fbfc33c20b3ba732336468bdb14cb2400c"
+  },
+  "scripts": {
+   "entries": [
+    {
+     "bytes": 8793,
+     "distribution": "public",
+     "path": "scripts/benchmark_llm.py",
+     "sha256": "3eeb598ffdc8271516d9192be98ea25ec956c2c6a7521918923b350fb63bb6bc"
+    },
+    {
+     "bytes": 727,
+     "distribution": "public",
+     "path": "scripts/build_vector_index.py",
+     "sha256": "50168301c8f6315aefb7f93ac93e5164e580df3c43570850261eb82f715fefcb"
+    },
+    {
+     "bytes": 2744,
+     "distribution": "public",
+     "path": "scripts/eval_retrieval.py",
+     "sha256": "88eb7c3f132d43e964c426374b6ace9255849b69990e8e154b07e2eabbe86e36"
+    },
+    {
+     "bytes": 2402,
+     "distribution": "public",
+     "path": "scripts/ingest_knowledge.py",
+     "sha256": "6fd717c4449a180a3e229aa4674de84583c70120226852995dedfb1c67fb1fe2"
+    },
+    {
+     "bytes": 1015,
+     "distribution": "public",
+     "path": "scripts/install_deps.ps1",
+     "sha256": "200eca7a68055c36603d155e4ef13e72ea8b58cf479b702a980369dae7fb29d9"
+    },
+    {
+     "bytes": 3621,
+     "distribution": "public",
+     "path": "scripts/run_investigation.py",
+     "sha256": "069f794f1c70820855d62c35a5bc2554a0b1db68ed8e9159fddd21487388e67e"
+    }
+   ],
+   "files": 6,
+   "strict": false,
+   "tree_sha256": "dc57ff68ac3f8ffbdc1097cf4e6d817fc907534d09a764c59e75df8e72a7f9ec"
+  },
+  "tests": {
+   "entries": [
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "tests/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 14418,
+     "distribution": "public",
+     "path": "tests/integration/test_graph.py",
+     "sha256": "c071e996de6bd5b6f60eafef0b904a80127bd010352616c70ec4ca464f4b1073"
+    },
+    {
+     "bytes": 13751,
+     "distribution": "public",
+     "path": "tests/integration/test_graph_reliability.py",
+     "sha256": "76af848b2f2a8e55062b50a5d9a7994678c635f922be7e3e77c17be67a51d4d3"
+    },
+    {
+     "bytes": 0,
+     "distribution": "public",
+     "path": "tests/unit/__init__.py",
+     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+     "bytes": 2788,
+     "distribution": "public",
+     "path": "tests/unit/test_foundation.py",
+     "sha256": "5a0a1eeba8a6f1d06bf17539c6d24727abe0adad369787a954977488a948d2fc"
+    },
+    {
+     "bytes": 6062,
+     "distribution": "public",
+     "path": "tests/unit/test_integrity_evtx_config.py",
+     "sha256": "31534001c7549c62250be027f0e05ba6130841a4e8dec94bff62f4b4f6791ab0"
+    },
+    {
+     "bytes": 27854,
+     "distribution": "public",
+     "path": "tests/unit/test_llm_benchmark.py",
+     "sha256": "7ac513b52124ff2cb01bf5f7c72905f6165bc490d63b64c9c308c8653f9a89e0"
+    },
+    {
+     "bytes": 7003,
+     "distribution": "public",
+     "path": "tests/unit/test_phase1_analysis.py",
+     "sha256": "04d893b883a732a83acb7fa861e8c436a424e3a6ec1502e3cda4b5703f8b50a6"
+    },
+    {
+     "bytes": 12481,
+     "distribution": "public",
+     "path": "tests/unit/test_rag.py",
+     "sha256": "71f3fbcc5bd5948d22aea45bccf10d67884c1d793c4143d5eb0aff56fe0719ba"
+    },
+    {
+     "bytes": 3353,
+     "distribution": "public",
+     "path": "tests/unit/test_vector_store.py",
+     "sha256": "99b73fd701c603352dc8182f1f77bc5cc3fb8ef3b47fd27ad9babcbe58c9207a"
+    }
+   ],
+   "files": 10,
+   "strict": false,
+   "tree_sha256": "3d2b6bc26f03abb59c16b64fd301263c4c00a05b17040be1af18975273fdb5db"
+  }
+ },
+ "withheld_local_only": {
+  "evaluation/results/llm_benchmark_v2_20261127T171958Z.json": {
+   "reason": "contains raw model reasoning (`thinking`), which repeated a synthetic canary planted in a prompt",
+   "sha256": "1a40a3a7c792d6038889d01b0afb6436a00e6c5dc95f134abb63c33d1f3a71d0"
+  },
+  "evaluation/results/qwen3_think_probe2_20261127.json": {
+   "reason": "contains raw model reasoning (`thinking`) from diagnostic probes",
+   "sha256": "cd903ea095bc3320d3c41d2e9dfd3161dc1102739f30b777cc832b87d2012bef"
+  },
+  "evaluation/results/qwen3_think_probe_20261127.json": {
+   "reason": "contains raw model reasoning (`thinking`) from diagnostic probes",
+   "sha256": "37d2f9727dedc636a19f25d8e4e31bc317c5eaa9c473237e16ee290bd2fd132c"
+  }
+ },
+ "withheld_note": "withheld files are bound to the frozen manifest only through the tree hash; a clone without them can NOT verify their content, and the public verifier reports them as NOT VERIFIED"
+}

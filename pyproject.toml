@@ -1,0 +1,13 @@
+[project]
+name = "aegis"
+version = "0.1.0"
+description = "Evidence-grounded multi-agent cybersecurity investigation platform (LangGraph + hybrid RAG)"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["aegis*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["live_llm: needs a running Ollama with the configured model"]

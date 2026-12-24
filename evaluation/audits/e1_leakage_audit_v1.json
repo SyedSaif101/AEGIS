@@ -1,0 +1,964 @@
+{
+ "format": "E1-INPUT-v1",
+ "sigma_release": [
+  "Release Date: 2026-07-09",
+  "Label: r2026-04-01-50-g552f3fee4",
+  "Commit-Hash: 552f3fee420ef232a8e5790c4fae591847e32347"
+ ],
+ "rules_parsed": 1377,
+ "yaml_errors": 0,
+ "rules_with_technique_tags": 1244,
+ "rules_gold_unknown (tagged, no taxonomy label)": 588,
+ "rules_untagged": 133,
+ "top_level_keys": {
+  "title": 1377,
+  "id": 1377,
+  "status": 1377,
+  "description": 1377,
+  "author": 1377,
+  "date": 1377,
+  "tags": 1377,
+  "logsource": 1377,
+  "detection": 1377,
+  "level": 1377,
+  "references": 1375,
+  "falsepositives": 1368,
+  "modified": 1044,
+  "related": 346,
+  "regression_tests_path": 66,
+  "simulation": 29
+ },
+ "nested_label_bearing_values_outside_removed_fields": {},
+ "residual_in_serialized_input (rules with >=1 hit, by field)": {
+  "title": {
+   "generic_tactic_word": 229,
+   "artefact_named_technique (unmasked by design)": 243,
+   "attack_software_name": 117,
+   "revoked_alias": 166
+  },
+  "description": {
+   "artefact_named_technique (unmasked by design)": 439,
+   "generic_tactic_word": 236,
+   "attack_software_name": 184,
+   "revoked_alias": 200
+  },
+  "logsource": {
+   "artefact_named_technique (unmasked by design)": 20,
+   "revoked_alias": 1
+  },
+  "detection": {
+   "uuid": 39,
+   "attack_software_name": 193,
+   "technique_name": 12,
+   "revoked_alias": 198,
+   "artefact_named_technique (unmasked by design)": 320,
+   "url": 11,
+   "tactic_name": 7,
+   "generic_tactic_word": 7
+  },
+  "falsepositives": {
+   "artefact_named_technique (unmasked by design)": 69,
+   "attack_software_name": 15,
+   "revoked_alias": 25,
+   "generic_tactic_word": 6
+  }
+ },
+ "residual_examples": {
+  "description:artefact_named_technique (unmasked by design)": [
+   {
+    "rule": "java_ognl_injection_exploitation_attempt.yml",
+    "hits": [
+     "Confluence"
+    ]
+   },
+   {
+    "rule": "opencanary_httpproxy_login_attempt.yml",
+    "hits": [
+     "proxy"
+    ]
+   },
+   {
+    "rule": "av_exploitation_framework.yml",
+    "hits": [
+     "malware"
+    ]
+   },
+   {
+    "rule": "av_hacktool.yml",
+    "hits": [
+     "malware",
+     "tool"
+    ]
+   }
+  ],
+  "title:generic_tactic_word": [
+   {
+    "rule": "java_rce_exploitation_attempt.yml",
+    "hits": [
+     "Execution"
+    ]
+   },
+   {
+    "rule": "azure_ad_azurehound_discovery.yml",
+    "hits": [
+     "Discovery"
+    ]
+   },
+   {
+    "rule": "lnx_auditd_web_rce.yml",
+    "hits": [
+     "Execution"
+    ]
+   },
+   {
+    "rule": "proc_creation_lnx_find_shell_execution.yml",
+    "hits": [
+     "Execution"
+    ]
+   }
+  ],
+  "description:generic_tactic_word": [
+   {
+    "rule": "java_rce_exploitation_attempt.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "nodejs_rce_exploitation_attempt.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "lnx_auditd_web_rce.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "proc_creation_lnx_awk_shell_spawn.yml",
+    "hits": [
+     "execution"
+    ]
+   }
+  ],
+  "description:attack_software_name": [
+   {
+    "rule": "opencanary_httpproxy_login_attempt.yml",
+    "hits": [
+     "page"
+    ]
+   },
+   {
+    "rule": "azure_ad_azurehound_discovery.yml",
+    "hits": [
+     "BloodHound"
+    ]
+   },
+   {
+    "rule": "lnx_auditd_bpfdoor_file_accessed.yml",
+    "hits": [
+     "BPFDoor"
+    ]
+   },
+   {
+    "rule": "net_connection_lnx_ngrok_tunnel.yml",
+    "hits": [
+     "ngrok"
+    ]
+   }
+  ],
+  "detection:uuid": [
+   {
+    "rule": "rpc_firewall_atsvc_lateral_movement.yml",
+    "hits": [
+     "1ff70682-0a51-30e8-076d-740be8cee98b"
+    ]
+   },
+   {
+    "rule": "rpc_firewall_atsvc_recon.yml",
+    "hits": [
+     "1ff70682-0a51-30e8-076d-740be8cee98b"
+    ]
+   },
+   {
+    "rule": "rpc_firewall_dcsync_attack.yml",
+    "hits": [
+     "e3514235-4b06-11d1-ab04-00c04fc2dcd2"
+    ]
+   },
+   {
+    "rule": "rpc_firewall_efs_abuse.yml",
+    "hits": [
+     "c681d488-d850-11d0-8c52-00c04fd90f7e",
+     "df1941c5-fe89-4e79-bf10-463657acf44d"
+    ]
+   }
+  ],
+  "title:artefact_named_technique (unmasked by design)": [
+   {
+    "rule": "rpc_firewall_remote_server_service_abuse.yml",
+    "hits": [
+     "Server"
+    ]
+   },
+   {
+    "rule": "rpc_firewall_remote_service_lateral_movement.yml",
+    "hits": [
+     "Server"
+    ]
+   },
+   {
+    "rule": "velocity_ssti_injection.yml",
+    "hits": [
+     "Server"
+    ]
+   },
+   {
+    "rule": "aws_cloudtrail_imds_malicious_usage.yml",
+    "hits": [
+     "Credentials"
+    ]
+   }
+  ],
+  "detection:attack_software_name": [
+   {
+    "rule": "av_exploitation_framework.yml",
+    "hits": [
+     "PowerSploit",
+     "Sliver"
+    ]
+   },
+   {
+    "rule": "av_hacktool.yml",
+    "hits": [
+     "Adfind",
+     "Havoc",
+     "Impacket",
+     "Koadic",
+     "Mimikatz"
+    ]
+   },
+   {
+    "rule": "av_password_dumper.yml",
+    "hits": [
+     "FormBook",
+     "Lazagne",
+     "Mimikatz",
+     "PWDump",
+     "Rubeus"
+    ]
+   },
+   {
+    "rule": "av_ransomware.yml",
+    "hits": [
+     "Babuk",
+     "Babyk",
+     "Chaos",
+     "Medusa",
+     "Ryuk"
+    ]
+   }
+  ],
+  "detection:technique_name": [
+   {
+    "rule": "av_password_dumper.yml",
+    "hits": [
+     "DCSync"
+    ]
+   },
+   {
+    "rule": "azure_ad_device_registration_policy_changes.yml",
+    "hits": [
+     "device registration"
+    ]
+   },
+   {
+    "rule": "azure_legacy_authentication_protocols.yml",
+    "hits": [
+     "Web Services"
+    ]
+   },
+   {
+    "rule": "lnx_clamav_relevant_message.yml",
+    "hits": [
+     "Rootkit"
+    ]
+   }
+  ],
+  "detection:revoked_alias": [
+   {
+    "rule": "aws_ec2_startup_script_change.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "aws_guardduty_disruption.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "aws_rds_public_db_restore.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "lnx_syslog_susp_named.yml",
+    "hits": [
+     "source"
+    ]
+   }
+  ],
+  "detection:artefact_named_technique (unmasked by design)": [
+   {
+    "rule": "aws_ec2_startup_script_change.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "aws_guardduty_disruption.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "aws_rds_public_db_restore.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "okta_fastpass_phishing_detection.yml",
+    "hits": [
+     "phishing"
+    ]
+   }
+  ],
+  "description:revoked_alias": [
+   {
+    "rule": "aws_sso_idp_change.yml",
+    "hits": [
+     "impersonation"
+    ]
+   },
+   {
+    "rule": "lnx_privileged_user_creation.yml",
+    "hits": [
+     "sudo"
+    ]
+   },
+   {
+    "rule": "win_security_rdp_localhost_login.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "win_security_invoke_obfuscation_clip_services_security.yml",
+    "hits": [
+     "PowerShell"
+    ]
+   }
+  ],
+  "falsepositives:artefact_named_technique (unmasked by design)": [
+   {
+    "rule": "azure_app_credential_added.yml",
+    "hits": [
+     "credentials"
+    ]
+   },
+   {
+    "rule": "okta_user_session_start_via_anonymised_proxy.yml",
+    "hits": [
+     "proxy"
+    ]
+   },
+   {
+    "rule": "zeek_rdp_public_listener.yml",
+    "hits": [
+     "server"
+    ]
+   },
+   {
+    "rule": "proxy_hktl_empire_ua_uri_patterns.yml",
+    "hits": [
+     "server"
+    ]
+   }
+  ],
+  "title:attack_software_name": [
+   {
+    "rule": "lnx_auditd_bpfdoor_file_accessed.yml",
+    "hits": [
+     "BPFDoor"
+    ]
+   },
+   {
+    "rule": "net_connection_lnx_ngrok_tunnel.yml",
+    "hits": [
+     "Ngrok"
+    ]
+   },
+   {
+    "rule": "net_dns_mal_cobaltstrike.yml",
+    "hits": [
+     "Cobalt Strike"
+    ]
+   },
+   {
+    "rule": "net_dns_wannacry_killswitch_domain.yml",
+    "hits": [
+     "Wannacry"
+    ]
+   }
+  ],
+  "falsepositives:attack_software_name": [
+   {
+    "rule": "net_connection_lnx_ngrok_tunnel.yml",
+    "hits": [
+     "ngrok"
+    ]
+   },
+   {
+    "rule": "proxy_ua_bitsadmin_susp_tld.yml",
+    "hits": [
+     "Bitsadmin"
+    ]
+   },
+   {
+    "rule": "web_webshell_regeorg.yml",
+    "hits": [
+     "ReGeorg"
+    ]
+   },
+   {
+    "rule": "win_alert_mimikatz_keywords.yml",
+    "hits": [
+     "Mimikatz"
+    ]
+   }
+  ],
+  "logsource:artefact_named_technique (unmasked by design)": [
+   {
+    "rule": "proxy_downloadcradle_webdav.yml",
+    "hits": [
+     "proxy"
+    ]
+   },
+   {
+    "rule": "proxy_hktl_baby_shark_default_agent_url.yml",
+    "hits": [
+     "proxy"
+    ]
+   },
+   {
+    "rule": "proxy_hktl_cobalt_strike_malleable_c2_requests.yml",
+    "hits": [
+     "proxy"
+    ]
+   },
+   {
+    "rule": "proxy_hktl_empire_ua_uri_patterns.yml",
+    "hits": [
+     "proxy"
+    ]
+   }
+  ],
+  "detection:url": [
+   {
+    "rule": "proxy_ua_frameworks.yml",
+    "hits": [
+     "http://www.google.com/bot.html)"
+    ]
+   },
+   {
+    "rule": "win_bits_client_new_transfer_via_ip_address.yml",
+    "hits": [
+     "http://1",
+     "http://2",
+     "http://3",
+     "http://4",
+     "http://5"
+    ]
+   },
+   {
+    "rule": "win_exchange_proxylogon_oabvirtualdir.yml",
+    "hits": [
+     "http://f/<script"
+    ]
+   },
+   {
+    "rule": "win_security_cobaltstrike_service_installs.yml",
+    "hits": [
+     "http://127.0.0.1:'"
+    ]
+   }
+  ],
+  "detection:tactic_name": [
+   {
+    "rule": "proxy_ua_hacktool.yml",
+    "hits": [
+     "stealth"
+    ]
+   },
+   {
+    "rule": "file_event_win_powershell_exploit_scripts.yml",
+    "hits": [
+     "Exfiltration",
+     "Persistence"
+    ]
+   },
+   {
+    "rule": "posh_pm_exploit_scripts.yml",
+    "hits": [
+     "Exfiltration",
+     "Persistence"
+    ]
+   },
+   {
+    "rule": "posh_pm_malicious_commandlets.yml",
+    "hits": [
+     "Exfiltration",
+     "Persistence"
+    ]
+   }
+  ],
+  "detection:generic_tactic_word": [
+   {
+    "rule": "proxy_webdav_external_execution.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "posh_ps_apt_silence_eda.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "proc_creation_win_powershell_susp_parameter_variation.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "proc_creation_win_registry_install_reg_debugger_backdoor.yml",
+    "hits": [
+     "Execution"
+    ]
+   }
+  ],
+  "title:revoked_alias": [
+   {
+    "rule": "web_xss_in_access_logs.yml",
+    "hits": [
+     "Scripting"
+    ]
+   },
+   {
+    "rule": "win_security_invoke_obfuscation_via_use_mshta_services_security.yml",
+    "hits": [
+     "MSHTA"
+    ]
+   },
+   {
+    "rule": "win_security_invoke_obfuscation_via_use_rundll32_services_security.yml",
+    "hits": [
+     "Rundll32"
+    ]
+   },
+   {
+    "rule": "win_security_powershell_script_installed_as_service.yml",
+    "hits": [
+     "PowerShell"
+    ]
+   }
+  ],
+  "falsepositives:revoked_alias": [
+   {
+    "rule": "win_security_account_discovery.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "win_security_gpo_scheduledtasks.yml",
+    "hits": [
+     "source"
+    ]
+   },
+   {
+    "rule": "win_security_remote_powershell_session.yml",
+    "hits": [
+     "PowerShell"
+    ]
+   },
+   {
+    "rule": "file_event_win_hktl_powerup_dllhijacking.yml",
+    "hits": [
+     "powershell"
+    ]
+   }
+  ],
+  "falsepositives:generic_tactic_word": [
+   {
+    "rule": "win_security_audit_log_cleared.yml",
+    "hits": [
+     "collection"
+    ]
+   },
+   {
+    "rule": "win_security_remote_powershell_session.yml",
+    "hits": [
+     "execution"
+    ]
+   },
+   {
+    "rule": "win_system_susp_eventlog_cleared.yml",
+    "hits": [
+     "collection"
+    ]
+   },
+   {
+    "rule": "proc_creation_win_gup_suspicious_execution.yml",
+    "hits": [
+     "Execution"
+    ]
+   }
+  ],
+  "logsource:revoked_alias": [
+   {
+    "rule": "posh_pc_remotefxvgpudisablement_abuse.yml",
+    "hits": [
+     "powershell"
+    ]
+   }
+  ]
+ },
+ "masks_applied (rules)": {
+  "tactic_name": 136,
+  "technique_name": 142,
+  "technique_id": 1,
+  "url": 5,
+  "uuid": 1
+ },
+ "label_words_in_masked_title_or_description (rules)": {
+  "scheduled_task_persistence": 19,
+  "wmi_execution": 30,
+  "account_privilege_change": 2,
+  "ingress_tool_transfer": 53,
+  "credential_dumping": 27,
+  "brute_force_authentication": 2,
+  "local_account_creation": 3,
+  "log_clearing_or_defense_impairment": 44,
+  "malicious_document_execution": 14,
+  "obfuscated_command": 76,
+  "service_creation": 17,
+  "registry_run_key_persistence": 8,
+  "signed_binary_proxy_execution": 23
+ },
+ "rules_with_any_label_word_for_own_gold": 184,
+ "sigma_tags_not_in_ingested_kb": {},
+ "revocations_for_missing_tags": {},
+ "identical_serialized_inputs": 0,
+ "related": {
+  "links_by_type": {
+   "derived": 132,
+   "similar": 364,
+   "obsolete": 85
+  },
+  "links_to_ids_not_in_corpus": {
+   "derived": 55,
+   "similar": 103,
+   "obsolete": 85
+  },
+  "components_related_only": {
+   "n_components": 1231,
+   "largest": [
+    12,
+    7,
+    5,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3
+   ],
+   "histogram": {
+    "10-24": 1,
+    "5-9": 2,
+    "3-4": 11,
+    "2": 100,
+    "1": 1117
+   },
+   "rules_in_components_ge10": 12
+  }
+ },
+ "near_duplicate_edges": {
+  "detection_jaccard>=0.6": 35
+ },
+ "families_related_plus_near_duplicates": {
+  "n_components": 1210,
+  "largest": [
+   12,
+   7,
+   5,
+   4,
+   4,
+   4,
+   4,
+   3,
+   3,
+   3
+  ],
+  "histogram": {
+   "10-24": 1,
+   "5-9": 2,
+   "3-4": 15,
+   "2": 112,
+   "1": 1080
+  },
+  "rules_in_components_ge10": 12
+ },
+ "family_edge_violations (must be 0)": 0,
+ "largest_families": [
+  {
+   "size": 12,
+   "sample_paths": [
+    "windows/process_creation/proc_creation_win_certutil_download_direct_ip.yml",
+    "windows/network_connection/net_connection_win_domain_dead_drop_resolvers.yml",
+    "windows/process_creation/proc_creation_win_certutil_download_file_sharing_domains.yml",
+    "windows/create_stream_hash/create_stream_hash_file_sharing_domains_download_susp_extension.yml",
+    "windows/process_creation/proc_creation_win_curl_download_susp_file_sharing_domains.yml",
+    "windows/network_connection/net_connection_win_susp_initiated_uncommon_or_suspicious_locations.yml"
+   ],
+   "gold_labels": {
+    "ingress_tool_transfer": 5,
+    "obfuscated_command": 2
+   }
+  },
+  {
+   "size": 7,
+   "sample_paths": [
+    "windows/powershell/powershell_script/posh_ps_susp_service_dacl_modification_set_service.yml",
+    "windows/process_creation/proc_creation_win_powershell_hide_services_via_set_service.yml",
+    "windows/process_creation/proc_creation_win_sc_sdset_allow_service_changes.yml",
+    "windows/powershell/powershell_script/posh_ps_using_set_service_to_hide_services.yml",
+    "windows/process_creation/proc_creation_win_sc_sdset_deny_service_access.yml",
+    "windows/process_creation/proc_creation_win_sc_sdset_hide_sevices.yml"
+   ],
+   "gold_labels": {
+    "service_creation": 3
+   }
+  },
+  {
+   "size": 5,
+   "sample_paths": [
+    "windows/process_creation/proc_creation_win_office_outlook_susp_child_processes.yml",
+    "windows/process_creation/proc_creation_win_office_susp_child_processes.yml",
+    "windows/process_creation/proc_creation_win_office_onenote_susp_child_processes.yml",
+    "windows/process_creation/proc_creation_win_wmic_susp_execution_via_office_process.yml",
+    "windows/process_creation/proc_creation_win_office_outlook_susp_child_processes_remote.yml"
+   ],
+   "gold_labels": {
+    "malicious_document_execution": 4,
+    "signed_binary_proxy_execution": 2,
+    "wmi_execution": 2,
+    "command_interpreter_execution": 1
+   }
+  },
+  {
+   "size": 4,
+   "sample_paths": [
+    "application/rpc_firewall/rpc_firewall_sasec_recon.yml",
+    "application/rpc_firewall/rpc_firewall_atsvc_lateral_movement.yml",
+    "application/rpc_firewall/rpc_firewall_sasec_lateral_movement.yml",
+    "application/rpc_firewall/rpc_firewall_atsvc_recon.yml"
+   ],
+   "gold_labels": {
+    "scheduled_task_persistence": 2
+   }
+  },
+  {
+   "size": 4,
+   "sample_paths": [
+    "windows/builtin/windefend/win_defender_antimalware_platform_expired.yml",
+    "windows/builtin/windefend/win_defender_virus_scan_disabled.yml",
+    "windows/builtin/windefend/win_defender_real_time_protection_disabled.yml",
+    "windows/builtin/windefend/win_defender_malware_and_pua_scan_disabled.yml"
+   ],
+   "gold_labels": {
+    "log_clearing_or_defense_impairment": 4
+   }
+  }
+ ],
+ "near_duplicate_threshold_sensitivity": {
+  "jaccard>=0.5": {
+   "edges": 102,
+   "n_components": 1174,
+   "largest": [
+    14,
+    12,
+    11,
+    7,
+    6,
+    5,
+    4,
+    4,
+    4,
+    4
+   ],
+   "histogram": {
+    "10-24": 3,
+    "5-9": 3,
+    "3-4": 20,
+    "2": 110,
+    "1": 1038
+   },
+   "rules_in_components_ge10": 37
+  },
+  "jaccard>=0.6": {
+   "edges": 35,
+   "n_components": 1210,
+   "largest": [
+    12,
+    7,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3
+   ],
+   "histogram": {
+    "10-24": 1,
+    "5-9": 2,
+    "3-4": 15,
+    "2": 112,
+    "1": 1080
+   },
+   "rules_in_components_ge10": 12
+  },
+  "jaccard>=0.7": {
+   "edges": 15,
+   "n_components": 1210,
+   "largest": [
+    12,
+    7,
+    5,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3
+   ],
+   "histogram": {
+    "10-24": 1,
+    "5-9": 2,
+    "3-4": 15,
+    "2": 112,
+    "1": 1080
+   },
+   "rules_in_components_ge10": 12
+  }
+ },
+ "rev2_proposal_logsource_plus_technique_family (rejected)": {
+  "n_components": 368,
+  "largest": [
+   688,
+   37,
+   25,
+   14,
+   13,
+   12,
+   12,
+   10,
+   9,
+   9
+  ],
+  "histogram": {
+   ">=25": 3,
+   "10-24": 5,
+   "5-9": 21,
+   "3-4": 20,
+   "2": 51,
+   "1": 268
+  },
+  "rules_in_components_ge10": 811
+ },
+ "mapping_targets_missing_in_kb": [],
+ "split_feasibility_per_label (families)": {
+  "brute_force_authentication": {
+   "rules": 9,
+   "families": 9
+  },
+  "credential_dumping": {
+   "rules": 100,
+   "families": 91
+  },
+  "obfuscated_command": {
+   "rules": 76,
+   "families": 55
+  },
+  "command_interpreter_execution": {
+   "rules": 178,
+   "families": 153
+  },
+  "ingress_tool_transfer": {
+   "rules": 27,
+   "families": 22
+  },
+  "scheduled_task_persistence": {
+   "rules": 26,
+   "families": 24
+  },
+  "local_account_creation": {
+   "rules": 8,
+   "families": 8
+  },
+  "account_privilege_change": {
+   "rules": 14,
+   "families": 14
+  },
+  "remote_service_lateral_movement": {
+   "rules": 50,
+   "families": 46
+  },
+  "registry_run_key_persistence": {
+   "rules": 8,
+   "families": 8
+  },
+  "service_creation": {
+   "rules": 36,
+   "families": 30
+  },
+  "log_clearing_or_defense_impairment": {
+   "rules": 120,
+   "families": 105
+  },
+  "signed_binary_proxy_execution": {
+   "rules": 88,
+   "families": 78
+  },
+  "wmi_execution": {
+   "rules": 20,
+   "families": 19
+  },
+  "malicious_document_execution": {
+   "rules": 21,
+   "families": 17
+  }
+ }
+}

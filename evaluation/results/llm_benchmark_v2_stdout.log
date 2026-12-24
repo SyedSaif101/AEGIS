@@ -1,0 +1,1 @@
+PREFLIGHT: {"ollama_version": "0.40.16", "server_running": true, "free_ram_gb": 6.48, "vram_used_mb": 568, "vram_total_mb": 6144, "vram_free_mb": 5576, "disk_free_gb": {"E:": 814.5, "C:": 18.3}, "models": {"qwen3:4b": {"installed": true, "manifest_on_store": true}}, "problems": [], "ok": true}

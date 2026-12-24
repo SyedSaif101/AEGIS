@@ -1,0 +1,2 @@
+model,status,struct_prompt_schema_valid,struct_schema_field_acc,tool_acc,args_acc,native_tools,reasoning_acc,fabricated_cites,cold_load_s,warm_wall_s,eval_tok_s,peak_vram_mb,gpu_fraction,peak_ollama_rss_mb,min_free_ram_gb
+qwen3:4b,ok,0.0,0.917,1.0,1.0,True,0.5,5,27.589,18.797,64.269,3688,1.0,2884.8,4.16

@@ -1,0 +1,226 @@
+{
+ "name": "attack_qrels_v1",
+ "granularity": "document",
+ "grades": "3=primary,2=closely related",
+ "review_status": "AUTHORED by the AI assistant; every relevant doc_id verified to exist in the ingested ATT&CK release (3 outdated IDs corrected: current ATT&CK uses T1685/T1686). PENDING independent human review of relevance judgements.",
+ "queries": [
+  {
+   "id": "a1",
+   "query": "attacker ran a base64 encoded powershell command with a hidden window",
+   "relevant": {
+    "attack:T1059.001": 3,
+    "attack:T1027": 2
+   }
+  },
+  {
+   "id": "a2",
+   "query": "creating a scheduled task so malware survives a reboot",
+   "relevant": {
+    "attack:T1053.005": 3
+   }
+  },
+  {
+   "id": "a3",
+   "query": "many failed logons followed by a success from the same external address",
+   "relevant": {
+    "attack:T1110": 3,
+    "attack:T1078": 2
+   }
+  },
+  {
+   "id": "a4",
+   "query": "new local administrator account created on a server",
+   "relevant": {
+    "attack:T1136.001": 3,
+    "attack:T1098": 2
+   }
+  },
+  {
+   "id": "a5",
+   "query": "word document macro launches the command prompt",
+   "relevant": {
+    "attack:T1204.002": 3,
+    "attack:T1566.001": 2,
+    "attack:T1059.003": 2
+   }
+  },
+  {
+   "id": "a6",
+   "query": "dumping credentials from lsass process memory",
+   "relevant": {
+    "attack:T1003.001": 3
+   }
+  },
+  {
+   "id": "a7",
+   "query": "clearing windows event logs to hide activity",
+   "relevant": {
+    "attack:T1685.005": 3,
+    "attack:T1685.001": 2
+   }
+  },
+  {
+   "id": "a8",
+   "query": "downloading additional tools from a remote server onto a compromised host",
+   "relevant": {
+    "attack:T1105": 3
+   }
+  },
+  {
+   "id": "a9",
+   "query": "lateral movement using smb admin shares",
+   "relevant": {
+    "attack:T1021.002": 3
+   }
+  },
+  {
+   "id": "a10",
+   "query": "persistence through registry run keys at logon",
+   "relevant": {
+    "attack:T1547.001": 3
+   }
+  },
+  {
+   "id": "a11",
+   "query": "disabling windows defender real time protection",
+   "relevant": {
+    "attack:T1685": 3
+   }
+  },
+  {
+   "id": "a12",
+   "query": "remote desktop protocol used to move between hosts",
+   "relevant": {
+    "attack:T1021.001": 3
+   }
+  },
+  {
+   "id": "a13",
+   "query": "windows management instrumentation used to execute commands remotely",
+   "relevant": {
+    "attack:T1047": 3
+   }
+  },
+  {
+   "id": "a14",
+   "query": "installing a malicious windows service for persistence",
+   "relevant": {
+    "attack:T1543.003": 3
+   }
+  },
+  {
+   "id": "a15",
+   "query": "injecting code into a legitimate running process",
+   "relevant": {
+    "attack:T1055": 3
+   }
+  },
+  {
+   "id": "a16",
+   "query": "obfuscated or encoded files used to evade detection",
+   "relevant": {
+    "attack:T1027": 3
+   }
+  },
+  {
+   "id": "a17",
+   "query": "pass the hash with ntlm to authenticate without the password",
+   "relevant": {
+    "attack:T1550.002": 3
+   }
+  },
+  {
+   "id": "a18",
+   "query": "kerberoasting service tickets offline cracking",
+   "relevant": {
+    "attack:T1558.003": 3
+   }
+  },
+  {
+   "id": "a19",
+   "query": "archiving collected data into a compressed file before exfiltration",
+   "relevant": {
+    "attack:T1560.001": 3
+   }
+  },
+  {
+   "id": "a20",
+   "query": "exfiltration of data to a cloud storage web service",
+   "relevant": {
+    "attack:T1567": 3,
+    "attack:T1567.002": 3
+   }
+  },
+  {
+   "id": "a21",
+   "query": "tactic describing techniques that run adversary code",
+   "relevant": {
+    "attack:TA0002": 3
+   }
+  },
+  {
+   "id": "a22",
+   "query": "compromised credentials used to log in as a legitimate user",
+   "relevant": {
+    "attack:T1078": 3
+   }
+  },
+  {
+   "id": "a23",
+   "query": "mshta executing a remote html application",
+   "relevant": {
+    "attack:T1218.005": 3
+   }
+  },
+  {
+   "id": "a24",
+   "query": "rundll32 proxy execution of a malicious dll",
+   "relevant": {
+    "attack:T1218.011": 3
+   }
+  },
+  {
+   "id": "a25",
+   "query": "modifying firewall rules to allow traffic",
+   "relevant": {
+    "attack:T1686": 3,
+    "attack:T1686.003": 3
+   }
+  },
+  {
+   "id": "a26",
+   "query": "command and control over https web protocols",
+   "relevant": {
+    "attack:T1071.001": 3
+   }
+  },
+  {
+   "id": "a27",
+   "query": "dns used for command and control tunnelling",
+   "relevant": {
+    "attack:T1071.004": 3
+   }
+  },
+  {
+   "id": "a28",
+   "query": "ransomware encrypting files to disrupt availability",
+   "relevant": {
+    "attack:T1486": 3
+   }
+  },
+  {
+   "id": "a29",
+   "query": "T1053.005",
+   "relevant": {
+    "attack:T1053.005": 3
+   }
+  },
+  {
+   "id": "a30",
+   "query": "what does technique T1003.001 describe",
+   "relevant": {
+    "attack:T1003.001": 3
+   }
+  }
+ ]
+}

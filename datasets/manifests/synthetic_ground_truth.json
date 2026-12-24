@@ -1,0 +1,57 @@
+{
+  "benign_auth": {
+    "label": "benign",
+    "attack_techniques": [],
+    "n_events": 5
+  },
+  "bruteforce_then_success": {
+    "label": "malicious",
+    "attack_techniques": [
+      "T1110"
+    ],
+    "n_events": 26
+  },
+  "encoded_powershell_download": {
+    "label": "malicious",
+    "attack_techniques": [
+      "T1059.001",
+      "T1105"
+    ],
+    "n_events": 4
+  },
+  "persistence_scheduled_task": {
+    "label": "malicious",
+    "attack_techniques": [
+      "T1053.005"
+    ],
+    "n_events": 3
+  },
+  "privesc_new_admin": {
+    "label": "malicious",
+    "attack_techniques": [
+      "T1136.001",
+      "T1098"
+    ],
+    "n_events": 3
+  },
+  "multi_stage_attack": {
+    "label": "malicious",
+    "attack_techniques": [
+      "T1110",
+      "T1059.001",
+      "T1053.005",
+      "T1021.002"
+    ],
+    "n_events": 17
+  },
+  "benign_admin_powershell": {
+    "label": "benign",
+    "attack_techniques": [],
+    "n_events": 4
+  },
+  "benign_encoded_ps_approved": {
+    "label": "benign",
+    "attack_techniques": [],
+    "n_events": 2
+  }
+}

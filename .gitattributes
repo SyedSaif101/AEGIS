@@ -1,0 +1,4 @@
+# Store and check out every file byte for byte, on every platform and whatever core.autocrlf says.
+# The frozen-specification hashes (evaluation/freeze/) are computed over exact bytes, and the frozen files mix CRLF and LF,
+# so any end-of-line conversion would make a fresh clone fail verification.
+* -text

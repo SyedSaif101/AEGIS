@@ -1,0 +1,77 @@
+{
+ "investigation_id": "inv-benign_auth",
+ "dataset": "benign_auth",
+ "question": "What happened and what should be done?",
+ "summary": "0 validated/disputed finding(s), 0 of medium or higher severity, over 5 events in dataset 'benign_auth'. Verdict: no_significant_findings.",
+ "verdict": "no_significant_findings",
+ "findings": [],
+ "rejected_findings": [],
+ "timeline_markdown": "| Time (UTC) | Host | Event | Notes | Ref |\n|---|---|---|---|---|\n| 2025-03-10 09:00:00 | ws01 | auth success for alice from 10.0.0.21 |  | `benign_auth:1` |\n| 2025-03-10 09:03:00 | ws01 | auth failure for carol from 10.0.0.23 |  | `benign_auth:4` |\n| 2025-03-10 09:04:00 | ws01 | auth success for carol from 10.0.0.23 |  | `benign_auth:5` |\n| 2025-03-10 09:05:00 | ws01 | auth success for bob from 10.0.0.22 |  | `benign_auth:2` |\n| 2025-03-10 10:00:00 | ws01 | auth success for alice from 10.0.0.21 |  | `benign_auth:3` |",
+ "recommendations": [],
+ "limitations": [
+  "Confidence scores are heuristic, not calibrated probabilities.",
+  "Knowledge retrieval mode: sparse BM25 + exact identifiers only.",
+  "Sigma rules were mapped to techniques only; none were executed against the logs."
+ ],
+ "human_review": null,
+ "iterations": 2,
+ "agent_runs": [
+  {
+   "agent": "detection",
+   "iteration": 1,
+   "status": "error",
+   "n_findings": 0,
+   "error": "ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 16296 and this is thread id 27476.",
+   "detail": {}
+  },
+  {
+   "agent": "forensics",
+   "iteration": 1,
+   "status": "error",
+   "n_findings": 0,
+   "error": "ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 16296 and this is thread id 1256.",
+   "detail": {}
+  },
+  {
+   "agent": "threat_intel",
+   "iteration": 1,
+   "status": "error",
+   "n_findings": 0,
+   "error": "ProgrammingError: SQLite objects created in a thread can only be used in that same thread. The object was created in thread id 16296 and this is thread id 24464.",
+   "detail": {}
+  },
+  {
+   "agent": "detection",
+   "iteration": 2,
+   "status": "ok",
+   "n_findings": 0,
+   "error": null,
+   "detail": {
+    "coverage_gaps": [],
+    "rules_executed": false
+   }
+  },
+  {
+   "agent": "forensics",
+   "iteration": 2,
+   "status": "ok",
+   "n_findings": 0,
+   "error": null,
+   "detail": {
+    "events": 5,
+    "correlations": 0,
+    "lineage_anomalies": 0
+   }
+  },
+  {
+   "agent": "threat_intel",
+   "iteration": 2,
+   "status": "ok",
+   "n_findings": 0,
+   "error": null,
+   "detail": {
+    "unresolved_techniques": []
+   }
+  }
+ ]
+}

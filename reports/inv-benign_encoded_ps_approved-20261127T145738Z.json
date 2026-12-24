@@ -1,0 +1,199 @@
+{
+ "investigation_id": "inv-benign_encoded_ps_approved-20261127T145738Z",
+ "dataset": "benign_encoded_ps_approved",
+ "question": "What happened and what should be done?",
+ "summary": "6 validated/disputed finding(s), 0 of medium or higher severity, over 2 events in dataset 'benign_encoded_ps_approved'. Verdict: no_significant_findings.",
+ "verdict": "no_significant_findings",
+ "findings": [
+  {
+   "finding_id": "F-32ac640fb08e",
+   "agent": "forensics",
+   "kind": "suspicious_lineage",
+   "claim": "Suspicious process lineage adm02|2200|stub1 -> adm02|8200|0: encoded PowerShell command",
+   "severity": "low",
+   "confidence": 0.55,
+   "event_uids": [
+    "benign_encoded_ps_approved:1"
+   ],
+   "citations": [],
+   "attack_ids": [],
+   "status": "validated",
+   "notes": [
+    "severity downgraded high->low by reviewer"
+   ],
+   "alternative_explanations": [
+    "launched by software-management agent ccmexec.exe (consistent with sanctioned administration)",
+    "decoded command shows no download/network/execution-cradle indicators: 'Get-Service | Where Status -eq Running'"
+   ]
+  },
+  {
+   "finding_id": "F-479ff22f8fb1",
+   "agent": "threat_intel",
+   "kind": "technique_context",
+   "claim": "Observed behaviour 'encoded_powershell' is consistent with ATT&CK T1027 Obfuscated Files or Information",
+   "severity": "info",
+   "confidence": 0.7,
+   "event_uids": [
+    "benign_encoded_ps_approved:1"
+   ],
+   "citations": [
+    "attack:T1027#0"
+   ],
+   "attack_ids": [
+    "T1027"
+   ],
+   "status": "validated",
+   "notes": [],
+   "alternative_explanations": []
+  },
+  {
+   "finding_id": "F-6d471f0317e6",
+   "agent": "detection",
+   "kind": "detection_coverage",
+   "claim": "Existing Sigma rules tagged T1059.001 relevant to 'encoded_powershell': Malicious Base64 Encoded PowerShell Keywords in Command Lines; Base64 Encoded PowerShell Command Detected; Malicious Base64 Encoded PowerShell Keywords in Command Lines",
+   "severity": "info",
+   "confidence": 0.7,
+   "event_uids": [
+    "benign_encoded_ps_approved:1"
+   ],
+   "citations": [
+    "sigma:f26c6093-6f14-4b12-800f-0fcb46f5ffd0#1",
+    "sigma:e32d4572-9826-4738-b651-95fa63747e8a#0",
+    "sigma:f26c6093-6f14-4b12-800f-0fcb46f5ffd0#0"
+   ],
+   "attack_ids": [
+    "T1059.001"
+   ],
+   "status": "validated",
+   "notes": [],
+   "alternative_explanations": []
+  },
+  {
+   "finding_id": "F-7c7174417cb1",
+   "agent": "detection",
+   "kind": "detection_coverage",
+   "claim": "Existing Sigma rules tagged T1027 relevant to 'encoded_powershell': Base64 Encoded PowerShell Command Detected; PowerShell Base64 Encoded WMI Classes; PowerShell Base64 Encoded Reflective Assembly Load",
+   "severity": "info",
+   "confidence": 0.7,
+   "event_uids": [
+    "benign_encoded_ps_approved:1"
+   ],
+   "citations": [
+    "sigma:e32d4572-9826-4738-b651-95fa63747e8a#0",
+    "sigma:1816994b-42e1-4fb1-afd2-134d88184f71#1",
+    "sigma:62b7ccc9-23b4-471e-aa15-6da3663c4d59#0"
+   ],
+   "attack_ids": [
+    "T1027"
+   ],
+   "status": "validated",
+   "notes": [],
+   "alternative_explanations": []
+  },
+  {
+   "finding_id": "F-a4b6d89a33e7",
+   "agent": "forensics",
+   "kind": "encoded_powershell",
+   "claim": "Encoded PowerShell command: encoded PowerShell command [host=adm02, process=C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe]",
+   "severity": "low",
+   "confidence": 0.55,
+   "event_uids": [
+    "benign_encoded_ps_approved:1"
+   ],
+   "citations": [],
+   "attack_ids": [
+    "T1059.001",
+    "T1027"
+   ],
+   "status": "validated",
+   "notes": [
+    "severity downgraded high->low by reviewer"
+   ],
+   "alternative_explanations": [
+    "launched by software-management agent ccmexec.exe (consistent with sanctioned administration)",
+    "decoded command shows no download/network/execution-cradle indicators: 'Get-Service | Where Status -eq Running'"
+   ]
+  },
+  {
+   "finding_id": "F-b10fbf6dae79",
+   "agent": "threat_intel",
+   "kind": "technique_context",
+   "claim": "Observed behaviour 'encoded_powershell' is consistent with ATT&CK T1059.001 PowerShell",
+   "severity": "info",
+   "confidence": 0.7,
+   "event_uids": [
+    "benign_encoded_ps_approved:1"
+   ],
+   "citations": [
+    "attack:T1059.001#0"
+   ],
+   "attack_ids": [
+    "T1059.001"
+   ],
+   "status": "validated",
+   "notes": [],
+   "alternative_explanations": []
+  }
+ ],
+ "rejected_findings": [],
+ "timeline_markdown": "| Time (UTC) | Host | Event | Notes | Ref |\n|---|---|---|---|---|\n| 2025-03-10 09:00:00 | adm02 | CORP\\itadmin started C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe (pid 8200) from C:\\Program Files\\Microsoft Configuration Manager\\CcmExec.exe: powershell.exe -NoProfile -EncodedCommand RwBlAHQALQBTAGUAcgB2AGkAYwBlACAAfAAgAFcAaABlAHIAZQAgAFMAdABhAHQAdQBzACAALQBlAHEAIABSAHUAbgBuAGkAbg | encoded_powershell | `benign_encoded_ps_approved:1` |\n| 2025-03-10 09:00:30 | adm02 | C:\\Windows\\CCM\\CcmExec.exe connected to 10.0.0.201:443 |  | `benign_encoded_ps_approved:2` |",
+ "recommendations": [
+  {
+   "action": "Investigate the parent application and the originating file; consider blocking Office child-process creation (ASR).",
+   "finding_ids": [
+    "F-32ac640fb08e"
+   ],
+   "mode": "recommendation_only"
+  },
+  {
+   "action": "Isolate the host for triage; collect the decoded command and parent document for analysis (do not execute).",
+   "finding_ids": [
+    "F-a4b6d89a33e7"
+   ],
+   "mode": "recommendation_only"
+  }
+ ],
+ "limitations": [
+  "Confidence scores are heuristic, not calibrated probabilities.",
+  "Knowledge retrieval mode: sparse BM25 + exact identifiers only.",
+  "Sigma rules were mapped to techniques only; none were executed against the logs.",
+  "Some findings have plausible benign explanations (see alternative_explanations); the reviewer heuristics were designed with the synthetic scenarios in view and are not independently validated."
+ ],
+ "human_review": null,
+ "iterations": 1,
+ "agent_runs": [
+  {
+   "agent": "detection",
+   "iteration": 1,
+   "status": "ok",
+   "n_findings": 2,
+   "error": null,
+   "detail": {
+    "coverage_gaps": [],
+    "rules_executed": false
+   }
+  },
+  {
+   "agent": "forensics",
+   "iteration": 1,
+   "status": "ok",
+   "n_findings": 2,
+   "error": null,
+   "detail": {
+    "events": 2,
+    "correlations": 1,
+    "lineage_anomalies": 1
+   }
+  },
+  {
+   "agent": "threat_intel",
+   "iteration": 1,
+   "status": "ok",
+   "n_findings": 2,
+   "error": null,
+   "detail": {
+    "unresolved_techniques": []
+   }
+  }
+ ]
+}

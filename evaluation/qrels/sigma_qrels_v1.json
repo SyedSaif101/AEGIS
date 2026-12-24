@@ -1,0 +1,100 @@
+{
+ "name": "sigma_qrels_v1",
+ "granularity": "document",
+ "grades": "3=directly relevant,2=related",
+ "review_status": "AUTHORED by the AI assistant from rule titles/tags; candidate pool came from BM25 top-8 so judgements are biased toward lexical retrieval (pooling bias) and incomplete (unjudged rules count as non-relevant). PENDING independent human review.",
+ "queries": [
+  {
+   "id": "s1",
+   "query": "base64 encoded powershell command line",
+   "relevant": {
+    "sigma:f26c6093-6f14-4b12-800f-0fcb46f5ffd0": 3,
+    "sigma:e32d4572-9826-4738-b651-95fa63747e8a": 3,
+    "sigma:fdb62a13-9a81-4e5c-a38f-ea93a16f6d7c": 3,
+    "sigma:88f680b8-070e-402c-ae11-d2914f2257f1": 3,
+    "sigma:1816994b-42e1-4fb1-afd2-134d88184f71": 3,
+    "sigma:62b7ccc9-23b4-471e-aa15-6da3663c4d59": 3,
+    "sigma:6385697e-9f1b-40bd-8817-f4a91f40508e": 3
+   }
+  },
+  {
+   "id": "s2",
+   "query": "scheduled task created with suspicious command",
+   "relevant": {
+    "sigma:f2c64357-b1d2-41b7-849f-34d2682c0fad": 3,
+    "sigma:39019a4e-317f-4ce3-ae63-309a8c6b53c5": 3,
+    "sigma:c4eeeeae-89f4-43a7-8b48-8d1bdfa66c78": 3,
+    "sigma:56c217c3-2de2-479b-990f-5c109ba8458f": 2,
+    "sigma:970823b7-273b-460a-8afc-3a6811998529": 2
+   }
+  },
+  {
+   "id": "s3",
+   "query": "new user account created with net.exe",
+   "relevant": {
+    "sigma:b9f0e6f5-09b4-4358-bae4-08408705bd5c": 3,
+    "sigma:0ac15ec3-d24f-4246-aa2a-3077bb1cf90e": 3,
+    "sigma:460479f3-80b7-42da-9c43-2cc1d54dbccd": 2,
+    "sigma:1bbf25b9-8038-4154-a50b-118f2a32be27": 2
+   }
+  },
+  {
+   "id": "s4",
+   "query": "lsass process memory dump",
+   "relevant": {
+    "sigma:c3e76af5-4ce0-4a14-9c9a-25ceb8fda182": 3,
+    "sigma:a49fa4d5-11db-418c-8473-1e014a8dd462": 3,
+    "sigma:a5a2d357-1ab8-4675-a967-ef9990a59391": 3,
+    "sigma:5afee48e-67dd-4e03-a783-f74259dcf998": 3,
+    "sigma:9bd012ee-0dff-44d7-84a0-aa698cfd87a3": 3,
+    "sigma:69ca12af-119d-44ed-b50f-a47af0ebc364": 3,
+    "sigma:55e29995-75e7-451a-bef0-6225e2f13597": 3,
+    "sigma:e5b33f7d-eb93-48b6-9851-09e1e610b6d7": 3
+   }
+  },
+  {
+   "id": "s5",
+   "query": "certutil downloading a file from an ip address",
+   "relevant": {
+    "sigma:13e6fe51-d478-4c7e-b0f2-6da9b400a829": 3,
+    "sigma:42a5f1e7-9603-4f6d-97ae-3f37d130d794": 3,
+    "sigma:0dba975d-a193-4ed1-a067-424df57570d1": 2
+   }
+  },
+  {
+   "id": "s6",
+   "query": "mshta running a remotely hosted hta file",
+   "relevant": {
+    "sigma:b98d0db6-511d-45de-ad02-e82a98729620": 3,
+    "sigma:67f113fa-e23d-4271-befa-30113b3e08b1": 2,
+    "sigma:cc7abbd0-762b-41e3-8a26-57ad50d2eea3": 2
+   }
+  },
+  {
+   "id": "s7",
+   "query": "disable windows defender protection via registry or powershell",
+   "relevant": {
+    "sigma:0eb46774-f1ab-4a74-8238-1155855f2263": 3,
+    "sigma:1ec65a5f-9473-4f12-97da-622044d6df21": 3,
+    "sigma:8ffc5407-52e3-478f-9596-0a7371eafe13": 2,
+    "sigma:a7ee1722-c3c5-aeff-3212-c777e4733217": 3
+   }
+  },
+  {
+   "id": "s8",
+   "query": "delete volume shadow copies",
+   "relevant": {
+    "sigma:c947b146-0abc-4c87-9c64-b17e9d7274a2": 3,
+    "sigma:21ff4ca9-f13a-41ad-b828-0077b2af2e40": 3,
+    "sigma:c1337eb8-921a-4b59-855b-4ba188ddcc42": 3
+   }
+  },
+  {
+   "id": "s9",
+   "query": "windows event log clearing or tampering",
+   "relevant": {
+    "sigma:cc36992a-4671-4f21-a91d-6c2b72a2edf5": 3
+   }
+  }
+ ]
+}

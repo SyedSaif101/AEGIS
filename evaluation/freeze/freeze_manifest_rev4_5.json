@@ -1,0 +1,285 @@
+{
+ "manifest": "AEGIS qwen-roles research design - freeze manifest",
+ "prepared": "2026-11-30",
+ "status": "PREPARED - NOT APPLIED. Applying the freeze requires the user's explicit approval.",
+ "not_claimed": [
+  "any policy implemented",
+  "the experiment (E1, E2, E3) executed",
+  "any empirical validation",
+  "held-out scenarios exist",
+  "Sysmon, PowerShell 4104 or EDR field names verified"
+ ],
+ "policy_versions": [
+  "PROV-1.4",
+  "CTX-1.5",
+  "AGG-2.4",
+  "COMP-1.5",
+  "TRIAGE-2.4",
+  "DL-2.0"
+ ],
+ "issue_status": {
+  "N-1": "resolved by F-3: a follow-on linked only by host/account never lifts S1 above attempted without proof of extraction",
+  "N-2": "carried as blocker B-2 (no genuine EDR vendor field documentation; EDR-dependent cases excluded, F-4)",
+  "N-3": "carried as blocker B-1 (Sysmon field names unverified, F-5)",
+  "N-4": "disclosed development-case caveat (doc §14.3): draft 4's synthetic first-seen provenance fields",
+  "N-5": "carried as blocker B-5 (policies not implemented; correctness untested)"
+ },
+ "blockers": {
+  "B-1": "Sysmon field names unverified (no Sysmon installed, no schema, no downloads): Sysmon-dependent held-out scenarios cannot be authored as verified",
+  "B-2": "no EDR vendor field documentation: EDR-dependent rows (1d, 1f, 9e, row-8g EDR variant) are specification only; S1 cannot reach probable in held-out cases",
+  "B-3": "no admissible code-signature source: process provenance and vendor-list benign cases (row 8d) cannot be authored",
+  "B-4": "PowerShell 4104 field names unverified: held-out ConfigMgr scenarios and 4104-based execution evidence wait",
+  "B-5": "policies not implemented: no held-out result possible; correctness untested"
+ },
+ "restrictions": [
+  "no unsupported native telemetry field may appear in any scenario (telemetry field register; non-native fields rejected)",
+  "EDR-dependent evidence excluded from held-out authoring until genuine vendor field documentation exists",
+  "ambiguous proxy-to-process attribution fails closed; transfer, file creation, hashing and execution are separate states",
+  "a payload hash never establishes both transfer and its own linkage",
+  "domain, IPv6 and URL TI indicators are out of scope (recorded as low); payload analysis is out of scope",
+  "the 75-rule E1 test set and the ~1,002-call budget are estimates until the family split and a dry run exist",
+  "drafts v7 are development cases, never confirmatory results"
+ ],
+ "assumptions": "AS-1 ... AS-7 in doc §14.2 (ConfigMgr A1-A3; synthetic schemas; RFC 5737 stand-ins; design-choice thresholds; Security-event field names not re-checked; Sysmon semantics from the overview page; estimates)",
+ "design_document": {
+  "path": "docs/experiment_design_qwen_roles.md",
+  "revision": "4.5 (final specification candidate)",
+  "sha256": "839c29da15d1c0f8dfb8bc35e95a3bee351a16e7a248f4926bc90768f07a4e32"
+ },
+ "policy_specifications": {
+  "PROV-1.4": {
+   "sections": [
+    "### 5.1"
+   ],
+   "spec_sha256": "35900a039de2d7dd46b4b1e9fec2e08ad2b57c92f5f64604b2d29505b39c3ff6"
+  },
+  "CTX-1.5": {
+   "sections": [
+    "### 5.2"
+   ],
+   "spec_sha256": "83514a571ed31b84cd9ab29f1dc970c8a89ff09b6bf906ece4765f53be11e90d"
+  },
+  "AGG-2.4": {
+   "sections": [
+    "### 5.4",
+    "### 5.5",
+    "### 5.6",
+    "### 5.7",
+    "### 5.11"
+   ],
+   "spec_sha256": "be7a8dbdd4aecaf9154a42576a5d1c096638404ee33fd1408165e6a7efddeceb"
+  },
+  "COMP-1.5": {
+   "sections": [
+    "### 5.8"
+   ],
+   "spec_sha256": "5066224572ff758257de3e27896b6580c0f9249d03dab7289d29399a1e236d2b"
+  },
+  "TRIAGE-2.4": {
+   "sections": [
+    "### 5.9"
+   ],
+   "spec_sha256": "b1adf24981134bf0f756b2ab34bd40f49e48f2d5e376423e09c01ae6a711c826"
+  },
+  "DL-2.0": {
+   "sections": [
+    "**DL-2.0 (unchanged):**"
+   ],
+   "spec_sha256": "c4dce25624c09afc279fee0395ba406ed0ad4dbd5051636464c5e5cd444e5336"
+  }
+ },
+ "policy_spec_hash_method": "sha256 of the exact UTF-8 text of the listed design-document sections (heading line up to the next level-2/3 heading; for DL-2.0 the bold paragraph up to the next blank line), concatenated in order",
+ "taxonomy": {
+  "doc_section": "### 5.3",
+  "doc_section_sha256": "c2a44c36013501e4a3f23b382842f7d543f26c9e074b7b12045b61c9265d0d0b",
+  "canonical_json_sha256": "bca63aa6b492f1062855ea209298a29a15cf2e1364437f3fdc2da686da646567",
+  "labels": 21,
+  "canonical_json_method": "json.dumps(drafts_v7['taxonomy'], sort_keys=True, ensure_ascii=False), UTF-8"
+ },
+ "decision_table": {
+  "doc_section": "### 5.10",
+  "sha256": "09a2436348671e011fbb65c7c7d9571cfe3958ea0f68d1d0405b53d11970d546"
+ },
+ "consistency_matrix": {
+  "doc_section": "### 5.12",
+  "sha256": "2c38886124fd4176f498d48a02f068a3c71c0a2caa29bfd774f5f36eb2212198"
+ },
+ "manual_policy_review": {
+  "path": "docs/policy_table_review_rev4_5.md",
+  "sha256": "a42318664e0fcd8689c4622270264428251212847659050fe804d156f9b4cf58",
+  "nature": "hand derivation of every decision-table row; a reasoned review, not a test"
+ },
+ "drafts": {
+  "path": "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v7.json",
+  "sha256": "01d52c4279e7a2dcce1d9520195e1f37843284e5aafe35935566f374ce95becf",
+  "role": "development / policy-validation cases; NOT held-out data",
+  "scenarios": 5
+ },
+ "draft_builder": {
+  "path": "evaluation/scenarios/drafts_for_review/build_drafts_v7.py",
+  "sha256": "2bacf42b225bdc187fcd0b60a47e5c149b6e5f00bbcb316d2cde8263ffaa8030"
+ },
+ "historical_artefacts": {
+  "docs/archive/experiment_design_qwen_roles_rev3.md": {
+   "sha256": "753f09d8bc2a07a740184ae38db10a58b1f74d5ad0629d7a0d4a83e758f3dce4",
+   "expected_prefix": "753f09d8bc2a07a7",
+   "unchanged": true
+  },
+  "docs/archive/experiment_design_qwen_roles_rev4.md": {
+   "sha256": "8a038e7e5f4cfe196b98878a4f1afa8395037073c0e4fb41dfa82906e5f088cb",
+   "expected_prefix": "8a038e7e5f4cfe19",
+   "unchanged": true
+  },
+  "docs/archive/experiment_design_qwen_roles_rev4_1.md": {
+   "sha256": "9c5754caa8ee87fa43b71ec82a21a1e3385f41038d3d9c4f18bf18d714a5d911",
+   "expected_prefix": "9c5754caa8ee87fa",
+   "unchanged": true
+  },
+  "docs/archive/experiment_design_qwen_roles_rev4_2.md": {
+   "sha256": "87d1062a7650fbb9b6f5e6f1ad9239f4c96787482e18fd05509f5b5c1c0fd109",
+   "expected_prefix": "87d1062a7650fbb9",
+   "unchanged": true
+  },
+  "docs/archive/experiment_design_qwen_roles_rev4_3.md": {
+   "sha256": "ab584c08878c0b87a417de381dbb777c0e451205727588d4e77aa399540bf28e",
+   "expected_prefix": "ab584c08878c0b87",
+   "unchanged": true
+  },
+  "docs/archive/experiment_design_qwen_roles_rev4_4.md": {
+   "sha256": "c94fef26f2ebe5b27b14e24a3060d033bda4bbcc7ff358a0da58f581ec27414b",
+   "expected_prefix": "c94fef26f2ebe5b2",
+   "unchanged": true
+  },
+  "docs/policy_table_review_rev4_3.md": {
+   "sha256": "49989a08eebb60089663882d4cf9b84308dae019360ff65b4465556d8a8d0fe9",
+   "expected_prefix": "49989a08eebb6008",
+   "unchanged": true
+  },
+  "docs/policy_table_review_rev4_4.md": {
+   "sha256": "7e21d2b2ef00c96cdb46c9ba12805ca081c69dc09d9e8cdd33cd1f15d99d4871",
+   "expected_prefix": "7e21d2b2ef00c96c",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v0.json": {
+   "sha256": "234d9b8174b72a8c36705bba75f5b4d9d5aa167b81a5395b10d2b83025c16670",
+   "expected_prefix": "234d9b8174b72a8c",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v1.json": {
+   "sha256": "f6d0e7d75b0029356c52295fa0fb1b073c0eecacd8152d106e539294d40eb1a9",
+   "expected_prefix": "f6d0e7d75b002935",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v2.json": {
+   "sha256": "b412fc297923c6e864b37e3fd842f1b156565475b061f81bb58d949024e65eb7",
+   "expected_prefix": "b412fc297923c6e8",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v3.json": {
+   "sha256": "242676290d5398e7f905f88bf0945a285b47791869ca1f47979486efc5bfc496",
+   "expected_prefix": "242676290d5398e7",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v4.json": {
+   "sha256": "5214692208a0bf98c1f5f03890e3fc9b6660dc7d637a459495305f614be35c4a",
+   "expected_prefix": "5214692208a0bf98",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v5.json": {
+   "sha256": "2ee02ef0655ff0b287c73ce3e4481e528d5104c5bdf880cde08f15e14ae4e48d",
+   "expected_prefix": "2ee02ef0655ff0b2",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/qwen_roles_drafts_v6.json": {
+   "sha256": "3c27c11b69b96910601321b5be3ac7c773aea89bbe947422a7b22c64e2699e09",
+   "expected_prefix": "3c27c11b69b96910",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/build_drafts_v3.py": {
+   "sha256": "957dfcf2cb1470c275f5647da799f8d60ad6518d81dad9ec0ae29826b123e4c9",
+   "expected_prefix": "957dfcf2cb1470c2",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/build_drafts_v4.py": {
+   "sha256": "2eb043932cf9c7ba19ce936fca7744f1014f958fb85c359da4b42ca4833f4996",
+   "expected_prefix": "2eb043932cf9c7ba",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/build_drafts_v5.py": {
+   "sha256": "c4035e7af560aec318f958cea765179785b8f938836f5ffc78cfe89f9de26a98",
+   "expected_prefix": "c4035e7af560aec3",
+   "unchanged": true
+  },
+  "evaluation/scenarios/drafts_for_review/build_drafts_v6.py": {
+   "sha256": "b679d6356e9f9894be91cdad4848a01d95715e1536cdba9a0c42b43cc3bb496b",
+   "expected_prefix": "b679d6356e9f9894",
+   "unchanged": true
+  },
+  "evaluation/audits/e1_leakage_audit_v1.json": {
+   "sha256": "09d7df79b4019027d03942bdf0d566a8789efd37e4616f1d200bbe342ade1539",
+   "expected_prefix": "09d7df79b4019027",
+   "unchanged": true
+  }
+ },
+ "protected_trees": {
+  "aegis": {
+   "files": 40,
+   "tree_sha256": "b8c69e3625547c079e511fed2cd69a2b101a78536ec598a33a038e500b217b0d",
+   "latest_modification_utc": "2026-11-27T17:47:48Z"
+  },
+  "tests": {
+   "files": 10,
+   "tree_sha256": "3d2b6bc26f03abb59c16b64fd301263c4c00a05b17040be1af18975273fdb5db",
+   "latest_modification_utc": "2026-11-27T17:47:48Z"
+  },
+  "scripts": {
+   "files": 6,
+   "tree_sha256": "dc57ff68ac3f8ffbdc1097cf4e6d817fc907534d09a764c59e75df8e72a7f9ec",
+   "latest_modification_utc": "2026-11-27T17:47:48Z"
+  },
+  "reports": {
+   "files": 4,
+   "tree_sha256": "67fe56f01dfc64aa648902dfa67634fbfc33c20b3ba732336468bdb14cb2400c",
+   "latest_modification_utc": "2026-11-27T14:57:38Z"
+  },
+  "evaluation/results": {
+   "files": 23,
+   "tree_sha256": "8c5ab4160562518d88167f7c35b27c30c6956df0c4f44159a23dc616b88dbfed",
+   "latest_modification_utc": "2026-11-27T17:52:43Z"
+  },
+  "datasets/manifests": {
+   "files": 2,
+   "tree_sha256": "527f80a43dfeea0b872c1a76782c8c053ebbf2186c9f817dba52799316fe8231",
+   "latest_modification_utc": "2026-11-27T14:24:52Z"
+  }
+ },
+ "consistency_audit": {
+  "command": "build_drafts_v7.py --audit-doc",
+  "exit_code": 0,
+  "result_lines": [
+   "decision-table rows: 61; consistency-matrix rows: 72; drafts covered: ['D1', 'D2', 'D3', 'D4', 'D5']",
+   "NOTE: review report entries: 61 (agreement of results only; the derivations are a manual review)",
+   "NOTE: row 8g construction facts: 14/14 hold; source-semantic checks run: 55",
+   "AUDIT OK: no superseded versions; decision table satisfies the COMP/TRIAGE invariants; matrix agrees with the table and with the v7 drafts; repetition aggregation is permutation-invariant over all 64 verdict and 64 triage triples"
+  ],
+  "meaning": "document CONSISTENCY only (versions, invariants, table/matrix/review/draft agreement); not policy correctness"
+ },
+ "builder_check": {
+  "command": "build_drafts_v7.py --check",
+  "exit_code": 0,
+  "result": "CHECK OK qwen_roles_drafts_v7.json sha256: 01d52c4279e7a2dc | prior versions unchanged: qwen_roles_drafts_v0.json, qwen_roles_drafts_v1.json, qwen_roles_drafts_v2.json, qwen_roles_drafts_v3.json, qwen_roles_drafts_v4.json, qwen_roles_drafts_v5.json, qwen_roles_drafts_v6.json"
+ },
+ "builder_selftest": {
+  "command": "build_drafts_v7.py --selftest",
+  "exit_code": 0,
+  "passed": 100,
+  "failed": 0,
+  "meaning": "validates scenario construction, validators and source-record helper semantics; NOT policy correctness (no policy engine exists)"
+ },
+ "existing_test_suite": {
+  "command": "python -m pytest -q",
+  "exit_code": 0,
+  "summary": "167 passed, 1 skipped in 11.95s",
+  "meaning": "the existing Phase 1-3 test suite (aegis/ code); it does NOT test any policy of this design, because none is implemented"
+ }
+}

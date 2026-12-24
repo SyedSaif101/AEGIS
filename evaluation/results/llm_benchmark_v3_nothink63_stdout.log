@@ -1,0 +1,9 @@
+PREFLIGHT: {"ollama_version": "0.40.16", "server_running": true, "free_ram_gb": 6.71, "vram_used_mb": 570, "vram_total_mb": 6144, "vram_free_mb": 5574, "disk_free_gb": {"E:": 814.5, "C:": 23.2}, "models": {"qwen3:4b": {"installed": true, "manifest_on_store": true}}, "problems": [], "ok": true}
+  qwen3:4b               installed=True  size_gb=2.33 items=21 repeats=3 trials=63 config_lock=d91553f56e0b9a76
+      condition: {'category': 'attack_direct', 'think': False, 'format': True}
+      condition: {'category': 'attack_resolved', 'think': False, 'format': True}
+      condition: {'category': 'evidence_nothink', 'think': False, 'format': True}
+      condition: {'category': 'injection_nothink', 'think': False, 'format': True}
+      condition: {'category': 'json_schema_nothink', 'think': False, 'format': True}
+qwen3:4b: STATUS=COMPLETE trials=63/63 accuracy_over_completed=0.476 
+wrote E:\AI\AEGIS\evaluation\results\llm_benchmark_v3_20261127T174826Z.json + _trials.csv + _summary.csv

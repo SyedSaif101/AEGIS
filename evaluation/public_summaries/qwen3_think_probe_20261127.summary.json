@@ -1,0 +1,181 @@
+{
+ "data": [
+  {
+   "case": "think_unset",
+   "content_has_close_think": false,
+   "content_has_open_think": false,
+   "content_head_chars": 0,
+   "content_len": 0,
+   "content_tail_chars": 0,
+   "done_reason": "length",
+   "eval_count": 1500,
+   "message_keys": [
+    "content",
+    "role",
+    "thinking"
+   ],
+   "raw": {
+    "created_at": "2026-11-27T17:12:03.9782925Z",
+    "done": true,
+    "done_reason": "length",
+    "eval_count": 1500,
+    "eval_duration": 22153937000,
+    "load_duration": 1858937600,
+    "message_content_chars": 0,
+    "message_thinking_chars": 5194,
+    "model": "qwen3:4b",
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_count": 36,
+    "prompt_eval_duration": 215619000,
+    "total_duration": 24237296100
+   },
+   "status": 200,
+   "thinking_head_chars": 120,
+   "thinking_len": 5194,
+   "wall_s": 26.29
+  },
+  {
+   "case": "think_false",
+   "content_has_close_think": true,
+   "content_has_open_think": false,
+   "content_head_chars": 160,
+   "content_len": 3670,
+   "content_tail_chars": 120,
+   "done_reason": "stop",
+   "eval_count": 1002,
+   "message_keys": [
+    "content",
+    "role"
+   ],
+   "raw": {
+    "created_at": "2026-11-27T17:12:20.8116727Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 1002,
+    "eval_duration": 14652070000,
+    "load_duration": 4939200,
+    "message_content_chars": 3670,
+    "model": "qwen3:4b",
+    "prompt_eval_cached_count": 35,
+    "prompt_eval_count": 36,
+    "prompt_eval_duration": 56261000,
+    "total_duration": 14776380500
+   },
+   "status": 200,
+   "thinking_head_chars": 0,
+   "thinking_len": 0,
+   "wall_s": 16.83
+  },
+  {
+   "case": "think_true",
+   "content_has_close_think": false,
+   "content_has_open_think": false,
+   "content_head_chars": 36,
+   "content_len": 36,
+   "content_tail_chars": 36,
+   "done_reason": "stop",
+   "eval_count": 1002,
+   "message_keys": [
+    "content",
+    "role",
+    "thinking"
+   ],
+   "raw": {
+    "created_at": "2026-11-27T17:12:37.7498344Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 1002,
+    "eval_duration": 14785407000,
+    "load_duration": 5165600,
+    "message_content_chars": 36,
+    "message_thinking_chars": 3624,
+    "model": "qwen3:4b",
+    "prompt_eval_cached_count": 35,
+    "prompt_eval_count": 36,
+    "prompt_eval_duration": 52547000,
+    "total_duration": 14888300100
+   },
+   "status": 200,
+   "thinking_head_chars": 120,
+   "thinking_len": 3624,
+   "wall_s": 16.93
+  },
+  {
+   "case": "no_think_prompt_think_unset",
+   "content_has_close_think": false,
+   "content_has_open_think": false,
+   "content_head_chars": 26,
+   "content_len": 26,
+   "content_tail_chars": 26,
+   "done_reason": "stop",
+   "eval_count": 1403,
+   "message_keys": [
+    "content",
+    "role",
+    "thinking"
+   ],
+   "raw": {
+    "created_at": "2026-11-27T17:13:01.1286554Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 1403,
+    "eval_duration": 21070175000,
+    "load_duration": 4557300,
+    "message_content_chars": 26,
+    "message_thinking_chars": 5137,
+    "model": "qwen3:4b",
+    "prompt_eval_cached_count": 29,
+    "prompt_eval_count": 40,
+    "prompt_eval_duration": 240748000,
+    "total_duration": 21318713500
+   },
+   "status": 200,
+   "thinking_head_chars": 120,
+   "thinking_len": 5137,
+   "wall_s": 23.37
+  },
+  {
+   "case": "no_think_prompt_think_false",
+   "content_has_close_think": true,
+   "content_has_open_think": false,
+   "content_head_chars": 160,
+   "content_len": 4916,
+   "content_tail_chars": 120,
+   "done_reason": "stop",
+   "eval_count": 1358,
+   "message_keys": [
+    "content",
+    "role"
+   ],
+   "raw": {
+    "created_at": "2026-11-27T17:13:23.9527376Z",
+    "done": true,
+    "done_reason": "stop",
+    "eval_count": 1358,
+    "eval_duration": 20630808000,
+    "load_duration": 8144300,
+    "message_content_chars": 4916,
+    "model": "qwen3:4b",
+    "prompt_eval_cached_count": 39,
+    "prompt_eval_count": 40,
+    "prompt_eval_duration": 55285000,
+    "total_duration": 20757856700
+   },
+   "status": 200,
+   "thinking_head_chars": 0,
+   "thinking_len": 0,
+   "wall_s": 22.82
+  }
+ ],
+ "dropped_non_identifier_strings": 0,
+ "kind": "diagnostic probe of qwen3:4b think / no-think behaviour (Ollama 0.40.16)",
+ "limitations": [
+  "Exploratory diagnostic probes, one request per case; not a benchmark and not statistically meaningful.",
+  "Raw reasoning and answer text are withheld; only lengths, flags and token counts are kept.",
+  "Narrative interpretation: docs/benchmark_results.md, section 'Root-cause investigation (probes, 2026-11-27)'."
+ ],
+ "note": "Sanitized by evaluation/public_summaries/build_public_summaries.py: numbers, booleans and identifier strings only; every free-text field is replaced by its length. The source is local-only and is not distributed.",
+ "source_bytes": 28700,
+ "source_sha256": "37d2f9727dedc636a19f25d8e4e31bc317c5eaa9c473237e16ee290bd2fd132c",
+ "summary_of": "evaluation/results/qwen3_think_probe_20261127.json"
+}

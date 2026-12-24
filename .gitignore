@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+database/*.db
+database/*.db-*
+database/qdrant/
+logs/
+reports/*
+!reports/.gitkeep
+datasets/raw/
+.pytest_cache/
+.env
+
+# runtime state: SQLite / LangGraph checkpoint files, installation logs, pytest temporary directory
+database/*.sqlite
+database/*.sqlite-*
+logs_pip*.txt
+.pytest_tmp/
+
+# the four frozen rev-4.5 investigation reports (synthetic data; audited 2026-12-05) are distributed; new reports stay local
+!reports/inv-benign_auth.json
+!reports/inv-benign_encoded_ps_approved-20261127T145738Z.json
+!reports/inv-encoded_powershell_download-20261127T145735Z.json
+!reports/inv-encoded_powershell_download.json
+
+# local-only frozen artefacts that contain raw model reasoning: never distributed. They are declared, by SHA-256, in
+# evaluation/freeze/public_baseline_rev4_5.json and summarised in evaluation/public_summaries/.
+evaluation/results/llm_benchmark_v2_20261127T171958Z.json
+evaluation/results/qwen3_think_probe_20261127.json
+evaluation/results/qwen3_think_probe2_20261127.json

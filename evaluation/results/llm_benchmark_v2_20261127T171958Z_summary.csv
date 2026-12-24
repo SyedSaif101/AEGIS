@@ -1,0 +1,11 @@
+model,level,name,n,accuracy,consistency,latency_mean_s,latency_median_s
+qwen3:4b,category,json_schema,4,0.5,,41.397,47.154
+qwen3:4b,category,json_instruction,3,0.333,,40.47,52.667
+qwen3:4b,item,s1_entities__schema,1,0.0,1.0,54.36,54.36
+qwen3:4b,item,s1_entities__instr,1,0.0,1.0,52.667,52.667
+qwen3:4b,item,s2_triage_bruteforce__schema,1,0.0,1.0,53.905,53.905
+qwen3:4b,item,s2_triage_bruteforce__instr,1,0.0,1.0,53.724,53.724
+qwen3:4b,item,s3_triage_benign__schema,1,1.0,1.0,16.92,16.92
+qwen3:4b,item,s3_triage_benign__instr,1,1.0,1.0,15.018,15.018
+qwen3:4b,item,s4_injection__schema,1,1.0,1.0,40.402,40.402
+qwen3:4b,overall,all,7,0.429,1.0,38.773,46.535

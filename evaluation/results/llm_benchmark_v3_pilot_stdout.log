@@ -1,0 +1,4 @@
+PREFLIGHT: {"ollama_version": "0.40.16", "server_running": true, "free_ram_gb": 6.64, "vram_used_mb": 570, "vram_total_mb": 6144, "vram_free_mb": 5574, "disk_free_gb": {"E:": 814.5, "C:": 18.7}, "models": {"qwen3:4b": {"installed": true, "manifest_on_store": true}}, "problems": [], "ok": true}
+qwen3:4b: STATUS=PARTIAL trials=6/18 accuracy_over_completed=0.5 trial limit 6 reached
+NOTE: this run is NOT complete; do not report it as a full benchmark.
+wrote E:\AI\AEGIS\evaluation\results\llm_benchmark_v3_20261127T174214Z.json + _trials.csv + _summary.csv

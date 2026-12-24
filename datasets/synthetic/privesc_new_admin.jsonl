@@ -1,0 +1,3 @@
+{"EventID": 4624, "Channel": "Security", "Provider": "Microsoft-Windows-Security-Auditing", "TimeCreated": "2025-03-10T09:00:00.000Z", "Computer": "SRV02", "TargetUserName": "svc_backup", "IpAddress": "10.0.0.50", "LogonType": 3}
+{"EventID": 4720, "Channel": "Security", "TimeCreated": "2025-03-10T09:02:00.000Z", "Computer": "SRV02", "SubjectUserName": "svc_backup", "TargetUserName": "support$adm"}
+{"EventID": 4732, "Channel": "Security", "TimeCreated": "2025-03-10T09:02:12.000Z", "Computer": "SRV02", "SubjectUserName": "svc_backup", "TargetUserName": "support$adm", "GroupName": "Administrators"}

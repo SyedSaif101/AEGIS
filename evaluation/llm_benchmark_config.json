@@ -1,0 +1,67 @@
+{
+  "_comment": "Benchmark v3 config. Candidates for GTX 1660 SUPER (6 GB) + 16 GB RAM; NONE are downloaded by the benchmark. qwen3:4b (E:) is a thinking-only build: think=false does not disable reasoning in free-form output; items fix think per condition (schema+think=false, schema+think=true, instruction+think=true). num_predict bounds output incl. reasoning. abort_free_ram_gb is the conservative stop threshold checked before every trial. qwen2.5-coder:7b is only on C: and not visible to the E: server.",
+  "ollama_url": "http://localhost:11434",
+  "options": {
+    "temperature": 0,
+    "num_ctx": 6144,
+    "num_predict": 4096
+  },
+  "repeats": 3,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "categories": [
+    "json_schema_nothink",
+    "json_schema_think",
+    "json_instruction_think",
+    "attack_direct",
+    "attack_resolved",
+    "evidence_nothink",
+    "evidence_think",
+    "injection_nothink",
+    "injection_think",
+    "tools",
+    "reasoning_mc",
+    "citation"
+  ],
+  "min_free_ram_gb": 5.0,
+  "abort_free_ram_gb": 4.0,
+  "min_free_vram_mb": 3500,
+  "model_store": "E:\\AI\\Models\\Ollama",
+  "request_timeout_s": 300,
+  "sample_interval_s": 0.5,
+  "models": [
+    {
+      "name": "qwen3:4b",
+      "think": true,
+      "notes": "installed 2026-11-27; thinking-only build"
+    },
+    {
+      "name": "llama3.2:3b",
+      "think": null,
+      "notes": "not installed"
+    },
+    {
+      "name": "phi4-mini:3.8b",
+      "think": null,
+      "notes": "not installed"
+    },
+    {
+      "name": "qwen2.5:3b",
+      "think": null,
+      "notes": "not installed"
+    },
+    {
+      "name": "gemma3:4b",
+      "think": null,
+      "notes": "not installed; may lack native tools"
+    },
+    {
+      "name": "qwen2.5-coder:7b",
+      "think": null,
+      "notes": "pre-existing on C: only; borderline for 6 GB VRAM"
+    }
+  ]
+}

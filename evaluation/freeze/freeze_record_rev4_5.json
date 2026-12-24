@@ -1,0 +1,97 @@
+{
+ "record": "AEGIS qwen-roles research design - FREEZE APPLIED",
+ "status": "FROZEN",
+ "applied": "2026-11-30",
+ "approval": "explicit user approval, 2026-11-30: 'I approve applying the revision 4.5 research-design freeze.' The approval covers freezing the specification only.",
+ "frozen_manifest": {
+  "path": "evaluation/freeze/freeze_manifest_rev4_5.json",
+  "sha256": "87018c555302be46781a67422152dbaf3c72974f2ae8695d9036fb25f23c4871",
+  "note": "the manifest is kept byte-identical to the prepared version; its internal 'status' field ('PREPARED - NOT APPLIED') records the preparation state and is superseded by this record"
+ },
+ "manifest_generator": {
+  "path": "evaluation/freeze/build_freeze_manifest.py",
+  "sha256": "cf92f94730cfb79072e35a2d8019f5812dafef009a21c9533a710adc868d0940"
+ },
+ "frozen_policy_versions": [
+  "PROV-1.4",
+  "CTX-1.5",
+  "AGG-2.4",
+  "COMP-1.5",
+  "TRIAGE-2.4",
+  "DL-2.0"
+ ],
+ "frozen_specification_hashes": {
+  "design_document": "839c29da15d1c0f8dfb8bc35e95a3bee351a16e7a248f4926bc90768f07a4e32",
+  "PROV-1.4": "35900a039de2d7dd46b4b1e9fec2e08ad2b57c92f5f64604b2d29505b39c3ff6",
+  "CTX-1.5": "83514a571ed31b84cd9ab29f1dc970c8a89ff09b6bf906ece4765f53be11e90d",
+  "AGG-2.4": "be7a8dbdd4aecaf9154a42576a5d1c096638404ee33fd1408165e6a7efddeceb",
+  "COMP-1.5": "5066224572ff758257de3e27896b6580c0f9249d03dab7289d29399a1e236d2b",
+  "TRIAGE-2.4": "b1adf24981134bf0f756b2ab34bd40f49e48f2d5e376423e09c01ae6a711c826",
+  "DL-2.0": "c4dce25624c09afc279fee0395ba406ed0ad4dbd5051636464c5e5cd444e5336",
+  "taxonomy_doc_section": "c2a44c36013501e4a3f23b382842f7d543f26c9e074b7b12045b61c9265d0d0b",
+  "taxonomy_canonical_json": "bca63aa6b492f1062855ea209298a29a15cf2e1364437f3fdc2da686da646567",
+  "decision_table": "09a2436348671e011fbb65c7c7d9571cfe3958ea0f68d1d0405b53d11970d546",
+  "consistency_matrix": "2c38886124fd4176f498d48a02f068a3c71c0a2caa29bfd774f5f36eb2212198",
+  "manual_policy_review": "a42318664e0fcd8689c4622270264428251212847659050fe804d156f9b4cf58",
+  "drafts_v7": "01d52c4279e7a2dcce1d9520195e1f37843284e5aafe35935566f374ce95becf",
+  "draft_builder_v7": "2bacf42b225bdc187fcd0b60a47e5c149b6e5f00bbcb316d2cde8263ffaa8030"
+ },
+ "verification_at_application": {
+  "manifest_check": "build_freeze_manifest.py --check: CHECK OK (all static hashes, 20 historical artefacts, 6 protected trees)",
+  "drafts_check": "build_drafts_v7.py --check: CHECK OK (sha256 01d52c4279e7a2dc)",
+  "consistency_audit": "build_drafts_v7.py --audit-doc: AUDIT OK (document consistency only)",
+  "builder_selftest": "100 passed, 0 failed (scenario construction and helper semantics only)",
+  "existing_test_suite": "167 passed, 1 skipped (existing Phase 1-3 code only; no policy of this design is implemented or tested)"
+ },
+ "design_document_status_note": "the design document's header still says 'not frozen' because it was frozen byte-for-byte; editing it would invalidate the frozen hash. Its frozen status is established by this record.",
+ "change_control": "any change to a frozen artefact (design document, policy sections, taxonomy, decision table, matrix, manual review, drafts v7, builder v7) requires a new revision with explicit user approval and a new manifest; build_freeze_manifest.py --check detects any drift",
+ "not_authorized_by_this_approval": [
+  "policy implementation",
+  "modifications to aegis/ or tests/",
+  "held-out scenarios",
+  "model inference",
+  "E1, E2, E3",
+  "downloads",
+  "Qwen integration",
+  "Phase 4"
+ ],
+ "not_claimed": [
+  "any policy implemented",
+  "the experiment (E1, E2, E3) executed",
+  "any empirical validation",
+  "held-out scenarios exist",
+  "Sysmon, PowerShell 4104 or EDR field names verified"
+ ],
+ "issue_status": {
+  "N-1": "resolved by F-3: a follow-on linked only by host/account never lifts S1 above attempted without proof of extraction",
+  "N-2": "carried as blocker B-2 (no genuine EDR vendor field documentation; EDR-dependent cases excluded, F-4)",
+  "N-3": "carried as blocker B-1 (Sysmon field names unverified, F-5)",
+  "N-4": "disclosed development-case caveat (doc §14.3): draft 4's synthetic first-seen provenance fields",
+  "N-5": "carried as blocker B-5 (policies not implemented; correctness untested)"
+ },
+ "blockers": {
+  "B-1": "Sysmon field names unverified (no Sysmon installed, no schema, no downloads): Sysmon-dependent held-out scenarios cannot be authored as verified",
+  "B-2": "no EDR vendor field documentation: EDR-dependent rows (1d, 1f, 9e, row-8g EDR variant) are specification only; S1 cannot reach probable in held-out cases",
+  "B-3": "no admissible code-signature source: process provenance and vendor-list benign cases (row 8d) cannot be authored",
+  "B-4": "PowerShell 4104 field names unverified: held-out ConfigMgr scenarios and 4104-based execution evidence wait",
+  "B-5": "policies not implemented: no held-out result possible; correctness untested"
+ },
+ "restrictions": [
+  "no unsupported native telemetry field may appear in any scenario (telemetry field register; non-native fields rejected)",
+  "EDR-dependent evidence excluded from held-out authoring until genuine vendor field documentation exists",
+  "ambiguous proxy-to-process attribution fails closed; transfer, file creation, hashing and execution are separate states",
+  "a payload hash never establishes both transfer and its own linkage",
+  "domain, IPv6 and URL TI indicators are out of scope (recorded as low); payload analysis is out of scope",
+  "the 75-rule E1 test set and the ~1,002-call budget are estimates until the family split and a dry run exist",
+  "drafts v7 are development cases, never confirmatory results"
+ ],
+ "remaining_dependencies": [
+  "separate explicit approval for policy implementation (doc §12, §16 B)",
+  "policy implementation with one executable test per decision-table row and matrix row; re-derivation of the manual review against the implementation",
+  "resolve B-1 (Sysmon field schema) and B-4 (PowerShell 4104 fields) before held-out authoring; B-2 and B-3 keep their exclusions while unresolved",
+  "construct and verify the E1 family-level split (per-label minimums)",
+  "author held-out scenarios from the behaviour plan; blind adjudication (two reviewers preferred)",
+  "freeze scenarios and gold; compute D0, D_sat, D_oracle, D0L; publish H before any inference",
+  "dry run for exact trial counts; then E1-E3 only on the user's go-ahead"
+ ]
+}

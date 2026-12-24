@@ -1,0 +1,115 @@
+{
+ "record": "AEGIS qwen-roles research design - FREEZE APPLIED, revision 4.6",
+ "status": "FROZEN",
+ "applied": "2026-12-15",
+ "approval": "explicit owner approval, 2026-12-15: 'The owner approves the R-a resolution to OC-1 and authorizes creation and freezing of experiment-design revision 4.6 under the scope below.' The approval covers the revision-4.6 specification changes (row 15d premise, AS-1 scope, history), the revision-4.6 review, this freeze and the supporting tooling and tests; it authorises no change to AGG, PROV or CTX policy semantics.",
+ "frozen_manifest": {
+  "path": "evaluation/freeze/freeze_manifest_rev4_6.json",
+  "sha256": "4c7bd62a16903beb8513bb4c23f966919dc9c5b4cc7c0be87e30b70ecb853ce9",
+  "note": "the manifest's 'status' field records that it was built for this freeze; frozen status is established by this record"
+ },
+ "manifest_generator": {
+  "path": "evaluation/freeze/build_freeze_manifest_rev4_6.py",
+  "sha256": "4e0ebae75983f4ece9aa06c5edf99d014a2221509d7a68d2ab1b79703acfb11d"
+ },
+ "hashing_generator": {
+  "path": "evaluation/freeze/build_freeze_manifest.py",
+  "sha256": "cf92f94730cfb79072e35a2d8019f5812dafef009a21c9533a710adc868d0940",
+  "note": "the revision-4.5 generator, unchanged; its hashing functions are reused read-only by the revision-4.6 builder"
+ },
+ "supersedes": {
+  "revision": "4.5",
+  "manifest": "evaluation/freeze/freeze_manifest_rev4_5.json",
+  "manifest_sha256": "87018c555302be46781a67422152dbaf3c72974f2ae8695d9036fb25f23c4871",
+  "record": "evaluation/freeze/freeze_record_rev4_5.json",
+  "record_sha256": "3a20a7f2fccaeb1c9fa72536b41c523a4a90d1696e57dcbaae28272014f7f5a7",
+  "archived_design_document": {
+   "path": "docs/archive/experiment_design_qwen_roles_rev4_5.md",
+   "sha256": "839c29da15d1c0f8dfb8bc35e95a3bee351a16e7a248f4926bc90768f07a4e32"
+  },
+  "manual_review": {
+   "path": "docs/policy_table_review_rev4_5.md",
+   "sha256": "a42318664e0fcd8689c4622270264428251212847659050fe804d156f9b4cf58"
+  },
+  "status": "historical specification, kept byte-identical and verified by verify_frozen_spec.py"
+ },
+ "frozen_policy_versions": [
+  "PROV-1.4",
+  "CTX-1.5",
+  "AGG-2.4",
+  "COMP-1.5",
+  "TRIAGE-2.4",
+  "DL-2.0"
+ ],
+ "frozen_specification_hashes": {
+  "design_document": "d135e90c5015b566f1706489cceb2d0935199aeeb87798a44954f771e70ac69a",
+  "PROV-1.4": "35900a039de2d7dd46b4b1e9fec2e08ad2b57c92f5f64604b2d29505b39c3ff6",
+  "CTX-1.5": "83514a571ed31b84cd9ab29f1dc970c8a89ff09b6bf906ece4765f53be11e90d",
+  "AGG-2.4": "be7a8dbdd4aecaf9154a42576a5d1c096638404ee33fd1408165e6a7efddeceb",
+  "COMP-1.5": "5066224572ff758257de3e27896b6580c0f9249d03dab7289d29399a1e236d2b",
+  "TRIAGE-2.4": "b1adf24981134bf0f756b2ab34bd40f49e48f2d5e376423e09c01ae6a711c826",
+  "DL-2.0": "c4dce25624c09afc279fee0395ba406ed0ad4dbd5051636464c5e5cd444e5336",
+  "taxonomy_doc_section": "c2a44c36013501e4a3f23b382842f7d543f26c9e074b7b12045b61c9265d0d0b",
+  "taxonomy_canonical_json": "bca63aa6b492f1062855ea209298a29a15cf2e1364437f3fdc2da686da646567",
+  "decision_table": "bb3f113765ac1e08ff22ad339ce55f5aa36959199b5717724b97b54418183019",
+  "consistency_matrix": "2c38886124fd4176f498d48a02f068a3c71c0a2caa29bfd774f5f36eb2212198",
+  "manual_policy_review": "d0513e258a4b42006e2f858d9df97e87b642bddfad9da349386b687bd60a1e4e",
+  "drafts_v7": "01d52c4279e7a2dcce1d9520195e1f37843284e5aafe35935566f374ce95becf",
+  "draft_builder_v7": "2bacf42b225bdc187fcd0b60a47e5c149b6e5f00bbcb316d2cde8263ffaa8030"
+ },
+ "equal_to_revision_4_5": [
+  "six policy-section hashes",
+  "taxonomy (section and canonical JSON)",
+  "consistency matrix",
+  "drafts v7",
+  "builder v7",
+  "protected-tree baseline"
+ ],
+ "changed_from_revision_4_5": {
+  "design_document": [
+   "839c29da15d1c0f8dfb8bc35e95a3bee351a16e7a248f4926bc90768f07a4e32",
+   "d135e90c5015b566f1706489cceb2d0935199aeeb87798a44954f771e70ac69a"
+  ],
+  "decision_table": [
+   "09a2436348671e011fbb65c7c7d9571cfe3958ea0f68d1d0405b53d11970d546",
+   "bb3f113765ac1e08ff22ad339ce55f5aa36959199b5717724b97b54418183019"
+  ],
+  "manual_policy_review": [
+   "a42318664e0fcd8689c4622270264428251212847659050fe804d156f9b4cf58",
+   "d0513e258a4b42006e2f858d9df97e87b642bddfad9da349386b687bd60a1e4e"
+  ]
+ },
+ "change_scope": [
+  "design document §5.10 row 15d: Combination cell only (OC-1, R-a); Verdict, Compromise, Triage and Path cells unchanged",
+  "design document §14.2 AS-1: scope cell (rows relying on the ConfigMgr assumptions A1-A3)",
+  "design document header (title and revision-4.6 note) and §13.6 (history)",
+  "new manual review docs/policy_table_review_rev4_6.md (revision 4.5 review + title, revision note and row 15d)"
+ ],
+ "protected_tree_treatment": "protected_trees below is the ORIGINAL baseline of the revision-4.5 freeze (2026-11-30), carried forward byte-for-byte from freeze_manifest_rev4_5.json; it is never replaced by current hashes. Strict trees (evaluation/results, reports, datasets/manifests) must equal it. Implementation trees (aegis, tests, scripts) are compared with it and reported (authorised implementation adds and changes files there). implementation_trees_at_rev4_6_freeze is an INFORMATIONAL snapshot of the implementation trees when this manifest was built, relative to the same baseline; it is not a baseline.",
+ "verification_at_application": {
+  "manifest_precheck": "build_freeze_manifest_rev4_6.py --check: CHECK OK: revision-4.6 static hashes match; revision 4.5 preserved; only the declared regions changed; strict trees equal the original baseline",
+  "consistency_audit": "AUDIT OK: no superseded versions; decision table satisfies the COMP/TRIAGE invariants; matrix agrees with the table and with the v7 drafts; repetition aggregation is permutation-invariant over all 64 verdict and 64 triage triples",
+  "consistency_audit_rev4_6_review": "AUDIT OK: no superseded versions; decision table satisfies the COMP/TRIAGE invariants; matrix agrees with the table and with the v7 drafts; repetition aggregation is permutation-invariant over all 64 verdict and 64 triage triples",
+  "drafts_check": "CHECK OK qwen_roles_drafts_v7.json sha256: 01d52c4279e7a2dc",
+  "builder_selftest": "100 passed, 0 failed",
+  "after_this_record": "verify_frozen_spec.py, the full test suite, the public-clone verifier and the clean-clone test run after this record is written (a record cannot contain its own verification); their results are recorded in docs/policy_implementation_notes.md §10 and docs/github_distribution_proposal.md"
+ },
+ "change_control": "any change to a frozen artefact (design document, policy sections, taxonomy, decision table, matrix, manual review, drafts v7, builder v7) requires a new revision with explicit owner approval and a new manifest; evaluation/freeze/verify_frozen_spec.py detects drift",
+ "not_authorized_by_this_approval": [
+  "changes to AGG, PROV or CTX policy semantics",
+  "changes to agg.py, prov.py or ctx.py",
+  "COMP-1.5, TRIAGE-2.4 or DL-2.0 implementation",
+  "Phase 4-6 work",
+  "changes to drafts v7 (D1-D5) or builder v7",
+  "staging, committing, pushing or publishing"
+ ],
+ "not_claimed": [
+  "AGG-2.4 signed off by the owner (implemented, frozen and validated; awaiting final owner sign-off)",
+  "COMP-1.5, TRIAGE-2.4 or DL-2.0 implemented",
+  "the experiment (E1, E2, E3) executed",
+  "any empirical validation",
+  "held-out scenarios exist",
+  "Sysmon, PowerShell 4104 or EDR field names verified"
+ ],
+ "issue_status_blockers_restrictions": "unchanged from freeze_record_rev4_5.json (N-1..N-5, B-1..B-5, restrictions)"
+}

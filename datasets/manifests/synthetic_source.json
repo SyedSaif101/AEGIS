@@ -1,0 +1,5 @@
+{
+  "source": "AEGIS synthetic generator (aegis/security/synthetic.py)",
+  "license": "project-internal",
+  "note": "Inert records; no payloads executed. IPs from RFC 5737 documentation ranges."
+}
